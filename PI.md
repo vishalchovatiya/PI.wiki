@@ -1,4 +1,4 @@
-## Please visit my wiki link for full list of PI questions
+## Full list of PI questions
 
 ### GRAPH
 
