@@ -25,5 +25,5 @@
 
 1. Merge Sort
 2. Quick Sort
-3. Heap Sort[Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
+3. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
 
