@@ -23,11 +23,11 @@
 
 ### SORTING
 
-1. Selection Sort
-2. Bubble Sort
-3. Insertion Sort
-4. Merge Sort
-5. Quick Sort
+1. Selection Sort [Selection Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Selection%20Sort.cpp)
+2. Bubble Sort [Bubble Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Bubble%20Sort.cpp)
+3. Insertion Sort [Insertion Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Insertion%20Sort.cpp)
+4. Merge Sort [Merge Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Merge%20Sort.cpp)
+5. Quick Sort [Quick Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Quick%20Sort.cpp)
 6. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
 7. Radix Sort
 
