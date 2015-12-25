@@ -8,7 +8,7 @@
 4. Check if given graph is bipartite or not. [Cycle in UNDirected Graph (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cycle%20in%20UNDirected%20Graph%20%28DFS%29.cpp)
 5. Find Cycle in Undirected Graph using Disjoint Set(Union-Find) Algo. [Cycle in UNDirected Graph.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cycle%20in%20UNDirected%20Graph%20%28Disjoint-Set%20OR%20Union-Find%29.cpp)
 6. Find Cycle in Directed Graph. [Cycle in Directed Graph (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cycle%20in%20Directed%20Graph%20%28DFS%29.cpp)
-7. TOPOLOGICAL Sort. [TOPOLOGICAL Sort (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/TOPOLOGICAL%20Sort%20%28DFS%29.cpp)
+7. Topological Sort. [TOPOLOGICAL Sort (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/TOPOLOGICAL%20Sort%20%28DFS%29.cpp)
 8. Kruskal's Algorithm. [Kruskal's MST.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Kruskal's%20MST.cpp)
 9. Priority Queue OR BinaryMinHeap.cpp. [Priority Queue OR BinaryMinHeap.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Priority%20Queue%20OR%20BinaryMinHeap.cpp)
 10. Prim's Algorithm. [Prim's MST.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Prim's%20MST.cpp)
