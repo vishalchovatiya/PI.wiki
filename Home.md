@@ -1,3 +1,3 @@
 ### Projects
-1. [C++ PI](https://github.com/VisheshPatel/PI/wiki/PI)
+1. [PI Questions for C++](https://github.com/VisheshPatel/PI/wiki/PI)
 
