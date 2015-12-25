@@ -1,5 +1,3 @@
-Welcome to the PI wiki!
-
 ### Projects
- PI
+1. [C++ PI](https://github.com/VisheshPatel/PI/wiki/PI)
 
