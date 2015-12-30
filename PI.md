@@ -31,3 +31,10 @@
 6. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
 7. Radix Sort
 
+
+### STACK
+
+1. Implement two stacks in an array [Implement two stacks in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Implement%20two%20stacks%20in%20an%20array.cpp)
+2. Reverse a stack using recursion [Reverse a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Reverse%20a%20stack%20using%20recursion.cpp)
+3. Sort a stack using recursion [Sort a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Sort%20a%20stack%20using%20recursion.cpp)
+
