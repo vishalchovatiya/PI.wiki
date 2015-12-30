@@ -23,18 +23,20 @@
 
 ### SORTING
 
-1. Selection Sort [Selection Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Selection%20Sort.cpp)
-2. Bubble Sort [Bubble Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Bubble%20Sort.cpp)
-3. Insertion Sort [Insertion Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Insertion%20Sort.cpp)
-4. Merge Sort [Merge Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Merge%20Sort.cpp)
-5. Quick Sort [Quick Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Quick%20Sort.cpp)
-6. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
-7. Radix Sort
+1. Cheat Sheet to remember things easily. [Sorting Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/SORTING/Cheat%20Sheet.txt)
+2. Selection Sort [Selection Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Selection%20Sort.cpp)
+3. Bubble Sort [Bubble Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Bubble%20Sort.cpp)
+4. Insertion Sort [Insertion Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Insertion%20Sort.cpp)
+5. Merge Sort [Merge Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Merge%20Sort.cpp)
+6. Quick Sort [Quick Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Quick%20Sort.cpp)
+7. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
+8. Radix Sort
 
 
 ### STACK
 
-1. Implement two stacks in an array [Implement two stacks in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Implement%20two%20stacks%20in%20an%20array.cpp)
-2. Reverse a stack using recursion [Reverse a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Reverse%20a%20stack%20using%20recursion.cpp)
-3. Sort a stack using recursion [Sort a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Sort%20a%20stack%20using%20recursion.cpp)
+1. Cheat Sheet to remember things easily. [Stack Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/STACK/Cheat%20Sheet.txt)
+2. Implement two stacks in an array [Implement two stacks in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Implement%20two%20stacks%20in%20an%20array.cpp)
+3. Reverse a stack using recursion [Reverse a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Reverse%20a%20stack%20using%20recursion.cpp)
+4. Sort a stack using recursion [Sort a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Sort%20a%20stack%20using%20recursion.cpp)
 
