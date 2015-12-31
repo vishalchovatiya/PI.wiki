@@ -43,4 +43,9 @@
 6. Given a string with unbalanced brackets how do you remove minimum number of extra brackets so that you are left with balanced brackets in the string [Balanced brackets in the string.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Balanced%20brackets%20in%20the%20string.cpp)
 
 
+### QUEUE
 
+1. Cheat Sheet to remember things easily. [Stack Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Cheat%20Sheet.txt)
+2. Implement Queue Using Stack[Implement Queue Using Stack.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Queue%20Using%20%20Stack.cpp)
+3. Implement Circular Queue Using Array [Implement Circular Queue Using Array.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Circular%20Queue%20Using%20Array.cpp)
+4. Priority Queue [PriorityQueue.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/PriorityQueue.cpp)
