@@ -45,7 +45,14 @@
 
 ### QUEUE
 
-1. Cheat Sheet to remember things easily. [Stack Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Cheat%20Sheet.txt)
+1. Cheat Sheet to remember things easily. [Queue Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Cheat%20Sheet.txt)
 2. Implement Queue Using Stack[Implement Queue Using Stack.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Queue%20Using%20%20Stack.cpp)
 3. Implement Circular Queue Using Array [Implement Circular Queue Using Array.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Circular%20Queue%20Using%20Array.cpp)
 4. Priority Queue [PriorityQueue.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/PriorityQueue.cpp)
+
+### LINKED LIST
+
+1. Cheat Sheet to remember things easily. [Linked List Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Cheat%20Sheet.txt)
+
+
+
