@@ -54,6 +54,16 @@
 ### LINKED LIST
 
 1. Cheat Sheet to remember things easily. [Linked List Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Cheat%20Sheet.txt)
+2. Nth Node from end of Linked List [Nth Node from end of Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Nth%20Node%20from%20end%20of%20Linked%20List.cpp)
+3. Remove duplicates from an unsorted LL [Remove duplicates from an unsorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Remove%20duplicates%20from%20an%20unsorted%20LL.cpp)
+4. Detect Cycle in Linked List [Detect Cycle in Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Detect%20Cycle%20in%20Linked%20List.cpp)
+5. Reverse LL Using Single Pointer [Reverse LL Using Single Pointer.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20Using%20Single%20Pointer.cpp)
+6. Merge 2 Sorted LL [Merge 2 Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20LL.cpp)
+7. Merge Point of 2 LL [Merge Point of 2 LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Point%20of%202%20LL.cpp)
+8. Merge Sort on LL [Merge Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20LL.cpp)
+
+
+
 
 
 
