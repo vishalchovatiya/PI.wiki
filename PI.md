@@ -61,6 +61,7 @@
 6. Merge 2 Sorted LL [Merge 2 Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20LL.cpp)
 7. Merge Point of 2 LL [Merge Point of 2 LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Point%20of%202%20LL.cpp)
 8. Merge Sort on LL [Merge Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20LL.cpp)
+9. Reverse LL in groups of given size [Reverse LL in groups of given size.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20in%20groups%20of%20given%20size.cpp)
 
 
 
