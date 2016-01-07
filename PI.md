@@ -66,6 +66,7 @@
 11. Reverse LL in groups of given size [Reverse LL in groups of given size.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20in%20groups%20of%20given%20size.cpp)
 12. Reverse LL in groups of alternate given size[Reverse LL in groups of alternate given size.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20in%20groups%20of%20alternate%20given%20size.cpp)
 13. Find a triplet from three linked lists with sum equal to a given number[Find a triplet from three linked lists with sum equal to a given number.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Find%20a%20triplet%20from%20three%20linked%20lists%20with%20sum%20equal%20to%20a%20given%20number.cpp)
+14. Flattening a LL[Flattening a Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Flattening%20a%20Linked%20List.cpp)
 
 
 
