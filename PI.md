@@ -69,6 +69,7 @@
 14. Flattening a LL[Flattening a Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Flattening%20a%20Linked%20List.cpp)
 15. Quick Sort on LL[Quick Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Quick%20Sort%20on%20LL.cpp)
 16. Flatten a Multi-level LL[Flatten a Multi-level LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Flatten%20a%20Multi-level%20LL.cpp)
+17. Merge 2 LL at alternate Position[Merge 2 LL at alternate Position.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20LL%20at%20alternate%20Position.cpp)
 
 
 
