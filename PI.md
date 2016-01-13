@@ -78,5 +78,6 @@
 23. Quick Sort on Doubly LL [Quick Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Quick%20Sort%20on%20Doubly%20LL.cpp)
 24. Merge 2 Sorted Doubly LL [Merge 2 Sorted Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20Doubly%20LL.cpp)
 25. Merge Sort on Doubly LL [Merge Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20Doubly%20LL.cpp)
+26. Swap Kth node of beginning with Kth node from end in a DLL [Swap Kth node of beg & End.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Swap%20Kth%20node%20from%20beginning%20with%20Kth%20node%20from%20end%20in%20a%20DLL.cpp)
 
 
