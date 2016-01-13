@@ -74,6 +74,7 @@
 19. Delete N nodes after M nodes of a LL[Delete N nodes after M nodes.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Delete%20N%20nodes%20after%20M%20nodes%20of%20a%20LL.cpp)
 20. Insertion Sort on LL[Insertion Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Insertion%20Sort%20on%20LL.cpp)
 21. Insert in Circular Sorted LL [Insert in Circular Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Insert%20in%20Circular%20Sorted%20LL.cpp)
-
+22. Reverse Doubly LL [Reverse Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20Doubly%20LL.cpp)
+23. Quick Sort on Doubly LL [Quick Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Quick%20Sort%20on%20Doubly%20LL.cpp)
 
 
