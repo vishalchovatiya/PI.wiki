@@ -76,5 +76,7 @@
 21. Insert in Circular Sorted LL [Insert in Circular Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Insert%20in%20Circular%20Sorted%20LL.cpp)
 22. Reverse Doubly LL [Reverse Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20Doubly%20LL.cpp)
 23. Quick Sort on Doubly LL [Quick Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Quick%20Sort%20on%20Doubly%20LL.cpp)
+24. Merge 2 Sorted Doubly LL [Merge 2 Sorted Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20Doubly%20LL.cpp)
+25. Merge Sort on Doubly LL [Merge Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20Doubly%20LL.cpp)
 
 
