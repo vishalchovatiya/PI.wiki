@@ -79,5 +79,7 @@
 24. Merge 2 Sorted Doubly LL [Merge 2 Sorted Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20Doubly%20LL.cpp)
 25. Merge Sort on Doubly LL [Merge Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20Doubly%20LL.cpp)
 26. Swap Kth node of beginning with Kth node of end in a DLL [Swap Kth node of beg & End.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Swap%20Kth%20node%20of%20beginning%20with%20Kth%20node%20of%20end%20in%20a%20DLL.cpp)
+27. Reverse Last K nodes of LL [Reverse Last K nodes of LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20Last%20K%20nodes%20of%20LL.cpp)
+27. Merge 2 Unsorted LL to Sorted LL [Merge 2 Unsorted LL to Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Unsorted%20LL%20to%20Sorted%20LL.cpp)
 
 
