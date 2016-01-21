@@ -83,3 +83,16 @@
 27. Merge 2 Unsorted LL to Sorted LL [Merge 2 Unsorted LL to Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Unsorted%20LL%20to%20Sorted%20LL.cpp)
 
 
+### BINARY TREE
+
+1. Cheat Sheet to remember things easily. [Binary Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Cheat%20Sheet.txt)
+2. Height of Binary Tree Iterative & Recursive [Height of Binary Tree Iterative & Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Height%20of%20Binary%20Tree%20Iterative%20%26%20Recursive.cpp)
+3. Level Order Traversal BFS - Iterative [Level Order Traversal BFS - Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Level%20Order%20Traversal%20BFS%20-%20Iterative.cpp)
+4. Level Order Traversal BFS - Recursive [Level Order Traversal BFS - Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Level%20Order%20Traversal%20BFS%20-%20Recursive.cpp)
+5. Depth First Traversal Preorder Postorder Inorder [Preorder Postorder Inorder.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Depth%20First%20Traversal%20Preorder%20Postorder%20Inorder.cpp)
+6. PreOrder Tree Traversal Iterative [Preorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PreOrder%20Tree%20Traversal%20Iterative.cpp)
+7. InOrder Tree Traversal Iterative [Inorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/InOrder%20Tree%20Traversal%20Iterative.cpp)
+8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
+
+
+
