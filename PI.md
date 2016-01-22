@@ -97,6 +97,9 @@
 10. Level Order Traversal in Spiral Form [Level Order Traversal in Spiral Form.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Level%20Order%20Traversal%20in%20Spiral%20Form.cpp)
 11. All Root to Leaf Path[All Root to Leaf Path.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/All%20Root%20to%20Leaf%20Path.cpp)
 12. Children Sum Property [Children Sum Property.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Children%20Sum%20Property.cpp)
+13. Diameter of Tree [Diameter of Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Diameter%20of%20Tree.cpp)
+14. Construct tree from given Preorder & Inorder traversal [Preorder & Inorder traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Construct%20tree%20from%20given%20Preorder%20%26%20Inorder%20traversal.cpp)
+15. Construct tree from given Postorder & Inorder traversal [Postorder & Inorder traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Construct%20tree%20from%20given%20Postorder%20%26%20Inorder%20traversal.cpp)
 
 
 
