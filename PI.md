@@ -93,8 +93,11 @@
 6. PreOrder Tree Traversal Iterative [Preorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PreOrder%20Tree%20Traversal%20Iterative.cpp)
 7. InOrder Tree Traversal Iterative [Inorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/InOrder%20Tree%20Traversal%20Iterative.cpp)
 8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
-8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
-8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
+9. Mirror Tree [Mirror Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Mirror%20Tree.cpp)
+10. Level Order Traversal in Spiral Form [Level Order Traversal in Spiral Form.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Level%20Order%20Traversal%20in%20Spiral%20Form.cpp)
+11. All Root to Leaf Path[All Root to Leaf Path.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/All%20Root%20to%20Leaf%20Path.cpp)
+12. Children Sum Property [Children Sum Property.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Children%20Sum%20Property.cpp)
+
 
 
 
