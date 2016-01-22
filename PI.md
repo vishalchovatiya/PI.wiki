@@ -93,6 +93,8 @@
 6. PreOrder Tree Traversal Iterative [Preorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PreOrder%20Tree%20Traversal%20Iterative.cpp)
 7. InOrder Tree Traversal Iterative [Inorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/InOrder%20Tree%20Traversal%20Iterative.cpp)
 8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
+8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
+8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/PostOrder%20Tree%20Traversal%20Iterative.cpp)
 
 
 
