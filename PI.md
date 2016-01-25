@@ -100,6 +100,8 @@
 13. Diameter of Tree [Diameter of Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Diameter%20of%20Tree.cpp)
 14. Construct tree from given Preorder & Inorder traversal [Preorder & Inorder traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Construct%20tree%20from%20given%20Preorder%20%26%20Inorder%20traversal.cpp)
 15. Construct tree from given Postorder & Inorder traversal [Postorder & Inorder traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Construct%20tree%20from%20given%20Postorder%20%26%20Inorder%20traversal.cpp)
+16. Connect nodes at same level [Connect nodes at same level.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Connect%20nodes%20at%20same%20level.cpp)
+
 
 
 
