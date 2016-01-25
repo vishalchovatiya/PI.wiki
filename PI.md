@@ -1,5 +1,9 @@
 ## Full list of PI questions
 
+
+### Theoretical Questions[Theoretical Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Theoretical%20Questions.txt)
+
+
 ### GRAPH
 
 1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cheat%20Sheet.txt)
@@ -104,8 +108,6 @@
 17. Binary Tree to Doubly LL [Binary Tree to Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Binary%20Tree%20to%20Doubly%20LL.cpp)
 18. Top Bottom Left Right View of Binary Tree[Top Bottom Left Right View of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Top%20Bottom%20Left%20Right%20View%20of%20Binary%20Tree.cpp)
 19. Lowest Common Ancestor[Lowest Common Ancestor.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Lowest%20Common%20Ancestor.cpp)
-
-
 
 
 
