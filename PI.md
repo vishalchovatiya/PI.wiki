@@ -108,6 +108,7 @@
 17. Binary Tree to Doubly LL [Binary Tree to Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Binary%20Tree%20to%20Doubly%20LL.cpp)
 18. Top Bottom Left Right View of Binary Tree[Top Bottom Left Right View of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Top%20Bottom%20Left%20Right%20View%20of%20Binary%20Tree.cpp)
 19. Lowest Common Ancestor[Lowest Common Ancestor.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Lowest%20Common%20Ancestor.cpp)
-
+20. Doubly LL to Binary Tree[DLL to BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Doubly%20LL%20to%20Binary%20Tree.cpp)
+21. Vertical Order Printing of Binary Tree[Vertical Order Printing of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Vertical%20Order%20Printing%20of%20Binary%20Tree.cpp)
 
 
