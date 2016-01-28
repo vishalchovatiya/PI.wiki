@@ -123,6 +123,13 @@
 20. Doubly LL to Binary Tree[DLL to BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Doubly%20LL%20to%20Binary%20Tree.cpp)
 21. Vertical Order Printing of Binary Tree[Vertical Order Printing of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Vertical%20Order%20Printing%20of%20Binary%20Tree.cpp)
 
+### BINARY SEARCH TREE
 
+1. Cheat Sheet to remember things easily. [Binary Search Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Cheat%20Sheet.txt)
+2. Search and Insert in BST [Search and Insert in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Search%20and%20Insert%20in%20BST.cpp)
+3. Deletion from BST [Deletion from BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Deletion%20from%20BST.cpp)
+4. Check if a binary tree is BST or not [Check if a binary tree is BST or not.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Check%20if%20a%20binary%20tree%20is%20BST%20or%20not.cpp)
+5. Inorder predecessor and successor BST[Inorder predecessor and successor BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Inorder%20predecessor%20and%20successor%20%20BST.cpp)
+6. Find k-th smallest element in BST[Find k-th smallest element in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Find%20k-th%20smallest%20element%20in%20BST.cpp)
 
 
