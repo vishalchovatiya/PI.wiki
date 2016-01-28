@@ -86,6 +86,18 @@
 27. Reverse Last K nodes of LL [Reverse Last K nodes of LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20Last%20K%20nodes%20of%20LL.cpp)
 27. Merge 2 Unsorted LL to Sorted LL [Merge 2 Unsorted LL to Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Unsorted%20LL%20to%20Sorted%20LL.cpp)
 
+### STRING
+
+1. Cheat Sheet to remember things easily [String Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Cheat%20Sheet.txt)
+2. Check for Anagram Property of Strings [Check for Anagram Property of Strings.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Check%20for%20Anagram%20Property%20of%20Strings.cpp)
+3. Find the depth of letters in a string [Find the depth of letters in a string.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Find%20the%20depth%20of%20letters%20in%20a%20string.cpp)
+
+### MATRIX
+
+1. Cheat Sheet to remember things easily [Matrix Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Cheat%20Sheet.txt)
+2. Multiply 2 Matrix [Multiply 2 Matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Multiply%202%20Matrix.cpp)
+3. Print Matrix Spirally [Print Matrix Spirally.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20Matrix%20Spirally.cpp)
+
 
 ### BINARY TREE
 
@@ -110,5 +122,7 @@
 19. Lowest Common Ancestor[Lowest Common Ancestor.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Lowest%20Common%20Ancestor.cpp)
 20. Doubly LL to Binary Tree[DLL to BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Doubly%20LL%20to%20Binary%20Tree.cpp)
 21. Vertical Order Printing of Binary Tree[Vertical Order Printing of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BINARY%20TREE/Vertical%20Order%20Printing%20of%20Binary%20Tree.cpp)
+
+
 
 
