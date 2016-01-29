@@ -131,5 +131,10 @@
 4. Check if a binary tree is BST or not [Check if a binary tree is BST or not.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Check%20if%20a%20binary%20tree%20is%20BST%20or%20not.cpp)
 5. Inorder predecessor and successor BST[Inorder predecessor and successor BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Inorder%20predecessor%20and%20successor%20%20BST.cpp)
 6. Find k-th smallest element in BST[Find k-th smallest element in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Find%20k-th%20smallest%20element%20in%20BST.cpp)
-
+7. Correct swapped nodes in BST[Correct swapped nodes in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Correct%20swapped%2C%20nodes%20in%20BST.cpp)
+8. Sorted LL to BST[Sorted LL to BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Sorted%20LL%20to%20BST.cpp)
+9. Find a pair with given sum in a Balanced BST[Find a pair with given sum in a Balanced BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Find%20a%20pair%20with%20given%20sum%20in%20a%20Balanced%20BST.cpp)
+10. Convert BT to BST[Convert BT to BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Convert%20BT%20to%20BST.cpp)
+11. Merge two BSTs with limited extra space[Merge two BSTs with limited extra space.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Merge%20two%20BSTs%20with%20limited%20extra%20space.cpp)
+12. Sorted Array to Balanced BST[Sorted Array to Balanced BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Sorted%20Array%20to%20Balanced%20BST.cpp)
 
