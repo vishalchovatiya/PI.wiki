@@ -140,7 +140,7 @@
 
 
 
-### AVL(Georgy Adelson-Velsky and Evgenii Landis's tree)
+### AVL TREE (Adelson-Velsky and Landis's tree)
 
 1. Cheat Sheet to remember things easily. [AVL Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Cheat%20Sheet.txt)
 2. Insertion AVL Tree [Insertion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Insertion%20AVL%20Tree.cpp)
