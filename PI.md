@@ -145,3 +145,10 @@
 1. Cheat Sheet to remember things easily. [AVL Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Cheat%20Sheet.txt)
 2. Insertion AVL Tree [Insertion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Insertion%20AVL%20Tree.cpp)
 3. Deletion AVL Tree [Deletion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Deletion%20AVL%20Tree.cpp)
+
+### BIT FIDDLING
+1. Cheat Sheet to remember things easily. [Bit Fiddling Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BITS/Cheat%20Sheet.txt)
+2. Number of bits required to represent given integer [Bits required to represent](https://github.com/VisheshPatel/PI/blob/master/BITS/Number%20of%20bits%20required%20to%20represent%20given%20integer.cpp)
+3. Set, Clear, Toggle bit MACROS [Set, Clear, Toggle MACROS.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Set%2C%20Clear%2C%20Toggle%20MACROS.cpp)
+4. Convert given number to binary hexadecimal or octal [Convert given number to binary hexadecimal or octal.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Convert%20given%20number%20to%20binary%20hexadecimal%20or%20octal.cpp)
+5. Checking Power of 2 [Checking Power of 2.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Checking%20Power%20of%202.cpp)
