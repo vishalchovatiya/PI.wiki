@@ -147,7 +147,7 @@
 3. Deletion AVL Tree [Deletion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Deletion%20AVL%20Tree.cpp)
 
 
-### AVL TREE (Adelson-Velsky and Landis's tree)
+### TRIE TREE 
 
 1. Cheat Sheet to remember things easily. [Trie Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Cheat%20Sheet.txt)
 2. Insertion & Search Trie Tree [Insertion Trie Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Insertion%20%26%20Search%20Trie.cpp)
