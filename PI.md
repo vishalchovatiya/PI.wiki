@@ -147,8 +147,16 @@
 3. Deletion AVL Tree [Deletion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Deletion%20AVL%20Tree.cpp)
 
 ### BIT FIDDLING
+
 1. Cheat Sheet to remember things easily. [Bit Fiddling Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BITS/Cheat%20Sheet.txt)
 2. Number of bits required to represent given integer [Bits required to represent](https://github.com/VisheshPatel/PI/blob/master/BITS/Number%20of%20bits%20required%20to%20represent%20given%20integer.cpp)
 3. Set, Clear, Toggle bit MACROS [Set, Clear, Toggle MACROS.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Set%2C%20Clear%2C%20Toggle%20MACROS.cpp)
 4. Convert given number to binary hexadecimal or octal [Convert given number to binary hexadecimal or octal.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Convert%20given%20number%20to%20binary%20hexadecimal%20or%20octal.cpp)
 5. Checking Power of 2 [Checking Power of 2.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Checking%20Power%20of%202.cpp)
+
+
+### ARRAY
+
+1. Cheat Sheet to remember things easily. [Array Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Cheat%20Sheet.txt)
+2. Maximum Sum Subarray [Maximum Sum Subarray.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Maximum%20Sum%20Subarray.cpp)
+3. Maximum of all subarrays of size k in time O(n) [Maximum of all subarrays of size k in time O(n).cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Maximum%20of%20all%20subarrays%20of%20size%20k%20in%20time%20O%28n%29.cpp)
