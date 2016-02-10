@@ -23,7 +23,8 @@
 15. A vertex in an UNdirected graph is an articulation point (or cut vertex) if removing it (and edges through it) disconnects the graph. [Articulation Points (Cut Vertices).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Articulation%20Points%20%28Cut%20Vertices%29.cpp)
 16. An edge in an UNdirected graph is a bridge if removing it disconnects the graph. [2 Edge Connectivity(Bridges).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/2%20Edge%20Connectivity%28Bridges%29.cpp)
 17. Traveling Salesman Problem. [Traveling Salesman Problem.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Travelling%20Salesman%20Problem.cpp)
-
+18. DFS Traversal Iterative [DFS Traversal Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/DFS%20Traversal%20Iterative.cpp)
+19. TOPOLOGICAL Sort (DFS) Iterative[TOPOLOGICAL Sort (DFS) Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/TOPOLOGICAL%20Sort%20%28DFS%29%20%20Iterative.cpp)
 
 ### SORTING
 
