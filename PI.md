@@ -173,6 +173,11 @@
 4. Convert given number to binary hexadecimal or octal [Convert given number to binary hexadecimal or octal.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Convert%20given%20number%20to%20binary%20hexadecimal%20or%20octal.cpp)
 5. Checking Power of 2 [Checking Power of 2.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Checking%20Power%20of%202.cpp)
 
+### MISCELLANEOUS
+
+1. Cheat Sheet to remember things easily. [Miscellaneous Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Cheat%20Sheet.txt)
+2. Horner’s Method to Evaluate Polynomial [Horner’s Method to Evaluate Polynomial.cpp](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Horner%E2%80%99s%20Method%20to%20Evaluate%20Polynomial.cpp)
+
 
 ### ARRAY
 
