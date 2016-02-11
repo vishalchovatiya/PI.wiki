@@ -38,6 +38,11 @@
 7. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
 8. Radix Sort
 
+### SEARCHING
+
+1. Cheat Sheet to remember things easily. [Searching Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Cheat%20Sheet.txt)
+2. Binary Search [Binary Search.cpp](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Binary%20Search.cpp)
+
 
 ### STACK
 
