@@ -36,7 +36,8 @@
 5. Merge Sort [Merge Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Merge%20Sort.cpp)
 6. Quick Sort [Quick Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Quick%20Sort.cpp)
 7. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
-8. Radix Sort
+8. Counting Sort. [Counting Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Counting%20Sort.cpp)
+9. Radix Sort
 
 ### SEARCHING
 
