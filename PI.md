@@ -39,6 +39,15 @@
 8. Counting Sort. [Counting Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Counting%20Sort.cpp)
 9. Radix Sort [Radix Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Radix%20Sort.cpp)
 
+
+### DIVIDE & CONQUER
+
+
+1. Cheat Sheet to remember things easily. [Divide & Conquer Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Cheat%20Sheet.txt)
+2. Power Function in LogN time [Power Function in LogN time.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Power%20Function%20in%20LogN%20time.cpp)
+3. Counting Inversion [Counting Inversion.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Counting%20Inversion.cpp)
+
+
 ### SEARCHING
 
 1. Cheat Sheet to remember things easily. [Searching Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Cheat%20Sheet.txt)
