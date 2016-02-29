@@ -139,6 +139,7 @@
 19. Lowest Common Ancestor[Lowest Common Ancestor.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Lowest%20Common%20Ancestor.cpp)
 20. Doubly LL to Binary Tree[DLL to BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Doubly%20LL%20to%20Binary%20Tree.cpp)
 21. Vertical Order Printing of Binary Tree[Vertical Order Printing of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Vertical%20Order%20Printing%20of%20Binary%20Tree.cpp)
+22. Value Balanced Binary Tree[Value Balanced BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Value%20Balanced%20Binary%20Tree.cpp)
 
 ### BINARY SEARCH TREE
 
@@ -154,6 +155,7 @@
 10. Convert BT to BST[Convert BT to BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Convert%20BT%20to%20BST.cpp)
 11. Merge two BSTs with limited extra space[Merge two BSTs with limited extra space.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Merge%20two%20BSTs%20with%20limited%20extra%20space.cpp)
 12. Sorted Array to Balanced BST[Sorted Array to Balanced BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Sorted%20Array%20to%20Balanced%20BST.cpp)
+13. Insert & Deletion from BST- Iterative[Insert & Deletion Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Insert%20%26%20Deletion%20from%20BST-%20Iterative.cpp)
 
 
 
