@@ -48,6 +48,7 @@
 1. Cheat Sheet to remember things easily. [Divide & Conquer Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Cheat%20Sheet.txt)
 2. Power Function in LogN time [Power Function in LogN time.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Power%20Function%20in%20LogN%20time.cpp)
 3. Counting Inversion [Counting Inversion.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Counting%20Inversion.cpp)
+4. Closest Pair of Points [Closest Pair of Points.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Closest%20Pair%20of%20Points.cpp)
 
 
 ### SEARCHING
