@@ -51,6 +51,14 @@
 4. Closest Pair of Points [Closest Pair of Points.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Closest%20Pair%20of%20Points.cpp)
 
 
+### GREEDY ALGO
+
+
+1. Cheat Sheet to remember things easily. [Greedy Algorithm Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Cheat%20Sheet.txt)
+2. Job Scheduling To Maximize Profit [Job Scheduling To Maximize Profit.cpp](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Job%20Scheduling%20To%20Maximize%20Profit.cpp)
+3. Huffman Coding( Data Compression Algorithm) [Huffman Coding(Compression Algorithm).cpp](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Huffman%20Coding%28Compression%20Algorithm%29.cpp)
+
+
 ### SEARCHING
 
 1. Cheat Sheet to remember things easily. [Searching Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Cheat%20Sheet.txt)
