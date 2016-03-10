@@ -58,13 +58,14 @@
 2. Job Scheduling To Maximize Profit [Job Scheduling To Maximize Profit.cpp](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Job%20Scheduling%20To%20Maximize%20Profit.cpp)
 3. Huffman Coding( Data Compression Algorithm) [Huffman Coding(Compression Algorithm).cpp](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Huffman%20Coding%28Compression%20Algorithm%29.cpp)
 
-### DIVIDE & CONQUER
+### DYNAMIC PROGRAMMING
 
 
 1. Cheat Sheet to remember things easily. [Dynamic Programming Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Cheat%20Sheet.txt)
 2. Fibonacci Sequence [Fibonacci Sequence.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Fibonacci%20Sequence.cpp)
 3. Factorial [Factorial.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Factorial.cpp)
 4. Matrix Chain Multiplication[Matrix Chain Multiplication.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Matrix%20Chain%20Multiplication.cpp)
+5. Stepping Stones[Stepping Stones.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Stepping%20Stones.cpp)
 
 
 ### SEARCHING
