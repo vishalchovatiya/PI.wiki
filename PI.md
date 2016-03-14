@@ -67,7 +67,7 @@
 4. Matrix Chain Multiplication[Matrix Chain Multiplication.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Matrix%20Chain%20Multiplication.cpp)
 5. Stepping Stones[Stepping Stones.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Stepping%20Stones.cpp)
 6. Weighted Job Scheduling[Weighted Job Scheduling.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Weighted%20Job%20Scheduling.cpp)
-
+7. Minimum No of Coin denomincation[Minimum Coin denomincation.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Minimum%20No%20of%20Coin%20denomincation.cpp)
 
 ### SEARCHING
 
