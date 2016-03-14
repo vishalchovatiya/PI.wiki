@@ -66,6 +66,7 @@
 3. Factorial [Factorial.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Factorial.cpp)
 4. Matrix Chain Multiplication[Matrix Chain Multiplication.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Matrix%20Chain%20Multiplication.cpp)
 5. Stepping Stones[Stepping Stones.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Stepping%20Stones.cpp)
+6. Weighted Job Scheduling[Weighted Job Scheduling.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Weighted%20Job%20Scheduling.cpp)
 
 
 ### SEARCHING
