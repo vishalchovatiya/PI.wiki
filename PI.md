@@ -69,6 +69,7 @@
 6. Weighted Job Scheduling[Weighted Job Scheduling.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Weighted%20Job%20Scheduling.cpp)
 7. Minimum No of Coin denomination[Minimum Coin denomination.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Minimum%20No%20of%20Coin%20denomincation.cpp)
 8. Longest Common Sub-sequence [Longest Common Sub-sequence.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Longest%20Common%20Sub-sequence.cpp)
+9. Edit Distance [Edit Distance.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Edit%20Distance.cpp)
 
 ### SEARCHING
 
