@@ -230,3 +230,4 @@
 4. Sort elements by frequency [Sort elements by frequency C++ STL.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Sort%20elements%20by%20frequency%20C%2B%2B%20STL.cpp)
 5. Find Sum Pair Array [Find Sum Pair Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Sum%20Pair%20Array.cpp)
 6. Segregate 0s and 1s in an array [Segregate 0s and 1s in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Segregate%200s%20and%201s%20in%20an%20array.cpp)
+7. Segregate 0s, 1s and 2s in an array [Segregate 0s, 1s and 2s in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Segregate%200s%2C%201s%20and%202s%20in%20an%20array.cpp)
