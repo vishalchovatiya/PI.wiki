@@ -227,3 +227,5 @@
 1. Cheat Sheet to remember things easily. [Array Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Cheat%20Sheet.txt)
 2. Maximum Sum Subarray [Maximum Sum Subarray.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Maximum%20Sum%20Subarray.cpp)
 3. Maximum of all subarrays of size k in time O(n) [Maximum of all subarrays of size k in time O(n).cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Maximum%20of%20all%20subarrays%20of%20size%20k%20in%20time%20O%28n%29.cpp)
+4. Sort elements by frequency [Sort elements by frequency C++ STL.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Sort%20elements%20by%20frequency%20C%2B%2B%20STL.cpp)
+5. Find Sum Pair Array [Find Sum Pair Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Sum%20Pair%20Array.cpp)
