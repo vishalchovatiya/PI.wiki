@@ -241,3 +241,4 @@
 12. Find the max in first increasing and then decreasing array[Find the max in first increasing and then decreasing array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20max%20in%20%20first%20increasing%20and%20then%20decreasing%20array.cpp)
 13. Find how many times sorted array rotated[Find how many times sorted array rotated.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20how%20many%20times%20sorted%20array%20rotated.cpp)
 14. Find Element in Sorted Rotated Array[Find Element in Sorted Rotated Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Element%20in%20Sorted%20Rotated%20Array.cpp)
+15. Trapping Rain Water[Trapping Rain Water.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Trapping%20Rain%20Water.cpp)
