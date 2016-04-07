@@ -242,3 +242,7 @@
 13. Find how many times sorted array rotated[Find how many times sorted array rotated.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20how%20many%20times%20sorted%20array%20rotated.cpp)
 14. Find Element in Sorted Rotated Array[Find Element in Sorted Rotated Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Element%20in%20Sorted%20Rotated%20Array.cpp)
 15. Trapping Rain Water[Trapping Rain Water.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Trapping%20Rain%20Water.cpp)
+16. Arrange given numbers to form the biggest no[Arrange given numbers to form the biggest no.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Arrange%20given%20numbers%20to%20form%20the%20biggest%20no.cpp)
+17. Find Triplet for given sum[Find Triplet for given sum.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Triplet%20for%20given%20sum.cpp)
+18. Minimum Length Unsorted Sub-array[Minimum Length Unsorted Sub-array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Minimum%20Length%20Unsorted%20Sub-array.cpp)
+19. Largest Sub-Array with Equal no of 1s & 0s[Largest Sub-Array with Equal no of 1s & 0s.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Largest%20Sub-Array%20with%20Equal%20no%20of%201s%20%26%200s.cpp)
