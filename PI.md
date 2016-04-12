@@ -246,3 +246,6 @@
 17. Find Triplet for given sum[Find Triplet for given sum.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Triplet%20for%20given%20sum.cpp)
 18. Minimum Length Unsorted Sub-array[Minimum Length Unsorted Sub-array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Minimum%20Length%20Unsorted%20Sub-array.cpp)
 19. Largest Sub-Array with Equal no of 1s & 0s[Largest Sub-Array with Equal no of 1s & 0s.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Largest%20Sub-Array%20with%20Equal%20no%20of%201s%20%26%200s.cpp)
+20. Permutations of a given string- Iterative[Print all distinct permutations of a given string- Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20all%20distinct%20permutations%20of%20a%20given%20string-%20Iterative.cpp)
+21. Permutations of a given string- Recursive[Print all permutations of a given string- Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20all%20permutations%20of%20a%20given%20string-%20Recursive.cpp)
+
