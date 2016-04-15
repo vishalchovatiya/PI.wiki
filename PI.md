@@ -251,3 +251,4 @@
 21. Permutations of a given string- Recursive[Print all permutations of a given string- Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20all%20permutations%20of%20a%20given%20string-%20Recursive.cpp)
 22. Print k Combination of Array size n[Print k Combination of Array size n.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20k%20Combination%20of%20Array%20size%20n.cpp)
 23. Find a sorted subsequence of size 3 in linear time[Find a sorted subsequence of size 3 in linear time.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20a%20sorted%20subsequence%20of%20size%203%20in%20linear%20time.cpp)
+24. Two elements whose sum is closest to zero[Two elements whose sum is closest to zero.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Two%20elements%20whose%20sum%20is%20closest%20to%20zero.cpp)
