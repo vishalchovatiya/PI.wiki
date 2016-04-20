@@ -253,3 +253,4 @@
 23. Find a sorted subsequence of size 3 in linear time[Find a sorted subsequence of size 3 in linear time.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20a%20sorted%20subsequence%20of%20size%203%20in%20linear%20time.cpp)
 24. Two elements whose sum is closest to zero[Two elements whose sum is closest to zero.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Two%20elements%20whose%20sum%20is%20closest%20to%20zero.cpp)
 25. Minimum number of jumps to reach end[Minimum number of jumps to reach end.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Minimum%20number%20of%20jumps%20to%20reach%20end.cpp)
+26. Given an array arr[], find the maximum j – i such that arr[j] arr[i][Given an array arr[], find the maximum j – i such that arr[j] arr[i].cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Given%20an%20array%20arr[]%2C%20find%20the%20maximum%20j%20%E2%80%93%20i%20such%20that%20arr[j]%20%20arr[i].cpp)
