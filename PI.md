@@ -226,6 +226,13 @@
 4. Factorial of Large Number [Factorial of Large Number.cpp](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Factorial%20of%20Large%20Number.cpp)
 
 
+### GAME & PUZZLE
+
+1. Cheat Sheet to remember things easily. [GAME & PUZZLE Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Cheat%20Sheet.txt)
+2. T-9 Keyboard [T-9 Keyboard.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/T-9%20Keyboard.cpp)
+3. Tower of Hanoi Iterative [Tower of Hanoi Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Tower%20of%20Hanoi%20Iterative.cpp)
+4. Tower of Hanoi Recursive[Tower of Hanoi Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Tower%20of%20Hanoi%20Recursive.cpp)
+
 ### ARRAY
 
 1. Cheat Sheet to remember things easily. [Array Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Cheat%20Sheet.txt)
