@@ -1,3 +1,264 @@
-### Projects
-1. [PI Questions for C++](https://github.com/VisheshPatel/PI/wiki/PI)
+## Full list of PI questions
 
+
+### Best Interview Questions that judge experienced C C++ developer[Best Interview Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Best%20Interview%20Questions%20that%20judge%20experienced%20C%20C%2B%2B%20developer.txt)
+
+### Theoretical Questions[Theoretical Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Theoretical%20Questions.txt)
+
+### C++ Template for Competitive Programming[Template for Competitive Programming.cpp](https://github.com/VisheshPatel/PI/blob/master/C%2B%2B%20Template%20for%20Competitive%20Programming.cpp)
+
+
+### GRAPH
+
+1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cheat%20Sheet.txt)
+2. BFS & DFS Traversal of Graph. [BFS & DFS Traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/BFS%20%26%20DFS%20Traversal.cpp)
+3. Check if given graph is bipartite or not. [Bipartite Test (BFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Bipartite%20Test%20%28BFS%29.cpp)
+4. Check if given graph is bipartite or not. [Cycle in UNDirected Graph (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cycle%20in%20UNDirected%20Graph%20%28DFS%29.cpp)
+5. Find Cycle in Undirected Graph using Disjoint Set(Union-Find) Algo. [Cycle in UNDirected Graph.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cycle%20in%20UNDirected%20Graph%20%28Disjoint-Set%20OR%20Union-Find%29.cpp)
+6. Find Cycle in Directed Graph. [Cycle in Directed Graph (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cycle%20in%20Directed%20Graph%20%28DFS%29.cpp)
+7. Topological Sort. [TOPOLOGICAL Sort (DFS).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/TOPOLOGICAL%20Sort%20%28DFS%29.cpp)
+8. Kruskal's Algorithm. [Kruskal's MST.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Kruskal's%20MST.cpp)
+9. Priority Queue OR BinaryMinHeap.cpp. [Priority Queue OR BinaryMinHeap.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Priority%20Queue%20OR%20BinaryMinHeap.cpp)
+10. Prim's Algorithm. [Prim's MST.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Prim's%20MST.cpp)
+11. Dijsktra's Algorithm. [Dijsktra's Algorithm.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Dijsktra's%20Algorithm.cpp)
+12. BellmanFord's Algorithm. [BellmanFord's Algorithm.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/BellmanFord's%20Algorithm.cpp)
+13. FloydWarshall's Algorithm. [FloydWarshall's Algorithm.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/FloydWarshall's%20Algorithm.cpp)
+14. Find Strongly Connected Components in Directed Graph. [Strongly Connected Components Kosaraju's Algorithm.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/FloydWarshall's%20Algorithm.cpp)
+15. A vertex in an UNdirected graph is an articulation point (or cut vertex) if removing it (and edges through it) disconnects the graph. [Articulation Points (Cut Vertices).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Articulation%20Points%20%28Cut%20Vertices%29.cpp)
+16. An edge in an UNdirected graph is a bridge if removing it disconnects the graph. [2 Edge Connectivity(Bridges).cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/2%20Edge%20Connectivity%28Bridges%29.cpp)
+17. Traveling Salesman Problem. [Traveling Salesman Problem.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Travelling%20Salesman%20Problem.cpp)
+18. DFS Traversal Iterative [DFS Traversal Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/DFS%20Traversal%20Iterative.cpp)
+19. TOPOLOGICAL Sort (DFS) Iterative[TOPOLOGICAL Sort (DFS) Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/TOPOLOGICAL%20Sort%20%28DFS%29%20%20Iterative.cpp)
+20. Longest Path DAG [Longest Path DAG.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Longest%20Path%20DAG.cpp)
+
+### SORTING
+
+1. Cheat Sheet to remember things easily. [Sorting Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/SORTING/Cheat%20Sheet.txt)
+2. Selection Sort [Selection Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Selection%20Sort.cpp)
+3. Bubble Sort [Bubble Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Bubble%20Sort.cpp)
+4. Insertion Sort [Insertion Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Insertion%20Sort.cpp)
+5. Merge Sort [Merge Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Merge%20Sort.cpp)
+6. Quick Sort [Quick Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Quick%20Sort.cpp)
+7. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
+8. Counting Sort. [Counting Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Counting%20Sort.cpp)
+9. Radix Sort [Radix Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Radix%20Sort.cpp)
+
+
+### DIVIDE & CONQUER
+
+
+1. Cheat Sheet to remember things easily. [Divide & Conquer Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Cheat%20Sheet.txt)
+2. Power Function in LogN time [Power Function in LogN time.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Power%20Function%20in%20LogN%20time.cpp)
+3. Counting Inversion [Counting Inversion.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Counting%20Inversion.cpp)
+4. Closest Pair of Points [Closest Pair of Points.cpp](https://github.com/VisheshPatel/PI/blob/master/DIVIDE%20%26%20CONQUER/Closest%20Pair%20of%20Points.cpp)
+
+
+### GREEDY ALGO
+
+
+1. Cheat Sheet to remember things easily. [Greedy Algorithm Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Cheat%20Sheet.txt)
+2. Job Scheduling To Maximize Profit [Job Scheduling To Maximize Profit.cpp](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Job%20Scheduling%20To%20Maximize%20Profit.cpp)
+3. Huffman Coding( Data Compression Algorithm) [Huffman Coding(Compression Algorithm).cpp](https://github.com/VisheshPatel/PI/blob/master/GREEDY%20ALGORITHM/Huffman%20Coding%28Compression%20Algorithm%29.cpp)
+
+### DYNAMIC PROGRAMMING
+
+
+1. Cheat Sheet to remember things easily. [Dynamic Programming Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Cheat%20Sheet.txt)
+2. Fibonacci Sequence [Fibonacci Sequence.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Fibonacci%20Sequence.cpp)
+3. Factorial [Factorial.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Factorial.cpp)
+4. Matrix Chain Multiplication[Matrix Chain Multiplication.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Matrix%20Chain%20Multiplication.cpp)
+5. Stepping Stones[Stepping Stones.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Stepping%20Stones.cpp)
+6. Weighted Job Scheduling[Weighted Job Scheduling.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Weighted%20Job%20Scheduling.cpp)
+7. Minimum No of Coin denomination[Minimum Coin denomination.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Minimum%20No%20of%20Coin%20denomincation.cpp)
+8. Longest Common Sub-sequence [Longest Common Sub-sequence.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Longest%20Common%20Sub-sequence.cpp)
+9. Edit Distance [Edit Distance.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Edit%20Distance.cpp)
+10. Domino Solitaire [Domino Solitaire.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Domino%20Solitaire.cpp)
+11. Grid Path [Grid Path.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Grid%20Path.cpp)
+
+
+
+### SEARCHING
+
+1. Cheat Sheet to remember things easily. [Searching Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Cheat%20Sheet.txt)
+2. Binary Search [Binary Search.cpp](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Binary%20Search.cpp)
+3. Find how many times sorted array rotated[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20how%20many%20times%20sorted%20array%20rotated.cpp)
+4. Find Element in Sorted Rotated Array[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Element%20in%20Sorted%20Rotated%20Array.cpp)
+5. Find the max in first increasing and then decreasing array[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20max%20in%20%20first%20increasing%20and%20then%20decreasing%20array.cpp)
+
+
+### STACK
+
+1. Cheat Sheet to remember things easily. [Stack Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/STACK/Cheat%20Sheet.txt)
+2. Implement two stacks in an array [Implement two stacks in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Implement%20two%20stacks%20in%20an%20array.cpp)
+3. Reverse a stack using recursion [Reverse a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Reverse%20a%20stack%20using%20recursion.cpp)
+4. Sort a stack using recursion [Sort a stack using recursion.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Sort%20a%20stack%20using%20recursion.cpp)
+5. Implement Stack Using Queue [Implement Stack Using Queue.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Implement%20Stack%20Using%20Queue.cpp)
+6. Given a string with unbalanced brackets how do you remove minimum number of extra brackets so that you are left with balanced brackets in the string [Balanced brackets in the string.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Balanced%20brackets%20in%20the%20string.cpp)
+7. Infix to Post-fix conversion [Infix to Postfix.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Infix%20to%20Postfix.cpp)
+
+
+### QUEUE
+
+1. Cheat Sheet to remember things easily. [Queue Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Cheat%20Sheet.txt)
+2. Implement Queue Using Stack[Implement Queue Using Stack.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Queue%20Using%20%20Stack.cpp)
+3. Implement Circular Queue Using Array [Implement Circular Queue Using Array.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Circular%20Queue%20Using%20Array.cpp)
+4. Priority Queue [PriorityQueue.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/PriorityQueue.cpp)
+
+### LINKED LIST
+
+1. Cheat Sheet to remember things easily. [Linked List Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Cheat%20Sheet.txt)
+2. Nth Node from end of Linked List [Nth Node from end of Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Nth%20Node%20from%20end%20of%20Linked%20List.cpp)
+3. Remove duplicates from an unsorted LL [Remove duplicates from an unsorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Remove%20duplicates%20from%20an%20unsorted%20LL.cpp)
+4. Detect Cycle in Linked List [Detect Cycle in Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Detect%20Cycle%20in%20Linked%20List.cpp)
+5. Reverse LL Using Single Pointer [Reverse LL Using Single Pointer.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20Using%20Single%20Pointer.cpp)
+6. Merge 2 Sorted LL [Merge 2 Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20LL.cpp)
+7. Merge Point of 2 LL [Merge Point of 2 LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Point%20of%202%20LL.cpp)
+8. Merge Sort on LL [Merge Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20LL.cpp)
+9. Add two numbers represented by LL [Add two numbers represented by LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Add%20two%20numbers%20represented%20by%20LL.cpp)
+10. Segregate Even Odd Nodes in LL [Segregate Even Odd Nodes in LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Segregate%20Even%20Odd%20Nodes%20in%20LL.cpp)
+11. Reverse LL in groups of given size [Reverse LL in groups of given size.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20in%20groups%20of%20given%20size.cpp)
+12. Reverse LL in groups of alternate given size[Reverse LL in groups of alternate given size.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20LL%20in%20groups%20of%20alternate%20given%20size.cpp)
+13. Find a triplet from three linked lists with sum equal to a given number[Find a triplet from three linked lists with sum equal to a given number.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Find%20a%20triplet%20from%20three%20linked%20lists%20with%20sum%20equal%20to%20a%20given%20number.cpp)
+14. Flattening a LL[Flattening a Linked List.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Flattening%20a%20Linked%20List.cpp)
+15. Quick Sort on LL[Quick Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Quick%20Sort%20on%20LL.cpp)
+16. Flatten a Multi-level LL[Flatten a Multi-level LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Flatten%20a%20Multi-level%20LL.cpp)
+17. Merge 2 LL at alternate Position[Merge 2 LL at alternate Position.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20LL%20at%20alternate%20Position.cpp)
+18. Merge two sorted LL such that merged list is in reverse order[Reverse merge two sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20two%20sorted%20LL%20such%20that%20merged%20list%20is%20in%20reverse%20order.cpp)
+19. Delete N nodes after M nodes of a LL[Delete N nodes after M nodes.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Delete%20N%20nodes%20after%20M%20nodes%20of%20a%20LL.cpp)
+20. Insertion Sort on LL[Insertion Sort on LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Insertion%20Sort%20on%20LL.cpp)
+21. Insert in Circular Sorted LL [Insert in Circular Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Insert%20in%20Circular%20Sorted%20LL.cpp)
+22. Reverse Doubly LL [Reverse Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20Doubly%20LL.cpp)
+23. Quick Sort on Doubly LL [Quick Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Quick%20Sort%20on%20Doubly%20LL.cpp)
+24. Merge 2 Sorted Doubly LL [Merge 2 Sorted Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Sorted%20Doubly%20LL.cpp)
+25. Merge Sort on Doubly LL [Merge Sort on Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%20Sort%20on%20Doubly%20LL.cpp)
+26. Swap Kth node of beginning with Kth node of end in a DLL [Swap Kth node of beg & End.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Swap%20Kth%20node%20of%20beginning%20with%20Kth%20node%20of%20end%20in%20a%20DLL.cpp)
+27. Reverse Last K nodes of LL [Reverse Last K nodes of LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Reverse%20Last%20K%20nodes%20of%20LL.cpp)
+27. Merge 2 Unsorted LL to Sorted LL [Merge 2 Unsorted LL to Sorted LL.cpp](https://github.com/VisheshPatel/PI/blob/master/LINKED%20LIST/Merge%202%20Unsorted%20LL%20to%20Sorted%20LL.cpp)
+
+### STRING
+
+1. Cheat Sheet to remember things easily [String Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Cheat%20Sheet.txt)
+2. Check for Anagram Property of Strings [Check for Anagram Property of Strings.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Check%20for%20Anagram%20Property%20of%20Strings.cpp)
+3. Find the depth of letters in a string [Find the depth of letters in a string.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Find%20the%20depth%20of%20letters%20in%20a%20string.cpp)
+4. Centralize the phrase for given line capacity [Centralize the phrase for given line capacity.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Centralize%20the%20phrase%20for%20given%20line%20capacity.cpp)
+
+### MATRIX
+
+1. Cheat Sheet to remember things easily [Matrix Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Cheat%20Sheet.txt)
+2. Multiply 2 Matrix [Multiply 2 Matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Multiply%202%20Matrix.cpp)
+3. Print Matrix Spirally [Print Matrix Spirally.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20Matrix%20Spirally.cpp)
+
+
+### BINARY TREE
+
+1. Cheat Sheet to remember things easily. [Binary Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Cheat%20Sheet.txt)
+2. Height of Binary Tree Iterative & Recursive [Height of Binary Tree Iterative & Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Height%20of%20Binary%20Tree%20Iterative%20%26%20Recursive.cpp)
+3. Level Order Traversal BFS - Iterative [Level Order Traversal BFS - Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Level%20Order%20Traversal%20BFS%20-%20Iterative.cpp)
+4. Level Order Traversal BFS - Recursive [Level Order Traversal BFS - Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Level%20Order%20Traversal%20BFS%20-%20Recursive.cpp)
+5. Depth First Traversal Preorder Postorder Inorder [Preorder Postorder Inorder.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Depth%20First%20Traversal%20Preorder%20Postorder%20Inorder.cpp)
+6. PreOrder Tree Traversal Iterative [Preorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/PreOrder%20Tree%20Traversal%20Iterative.cpp)
+7. InOrder Tree Traversal Iterative [Inorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/InOrder%20Tree%20Traversal%20Iterative.cpp)
+8. PostOrder Tree Traversal Iterative [Postorder Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/PostOrder%20Tree%20Traversal%20Iterative.cpp)
+9. Mirror Tree [Mirror Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Mirror%20Tree.cpp)
+10. Level Order Traversal in Spiral Form [Level Order Traversal in Spiral Form.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Level%20Order%20Traversal%20in%20Spiral%20Form.cpp)
+11. All Root to Leaf Path[All Root to Leaf Path.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/All%20Root%20to%20Leaf%20Path.cpp)
+12. Children Sum Property [Children Sum Property.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Children%20Sum%20Property.cpp)
+13. Diameter of Tree [Diameter of Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Diameter%20of%20Tree.cpp)
+14. Construct tree from given Preorder & Inorder traversal [Preorder & Inorder traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Construct%20tree%20from%20given%20Preorder%20%26%20Inorder%20traversal.cpp)
+15. Construct tree from given Postorder & Inorder traversal [Postorder & Inorder traversal.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Construct%20tree%20from%20given%20Postorder%20%26%20Inorder%20traversal.cpp)
+16. Connect nodes at same level [Connect nodes at same level.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Connect%20nodes%20at%20same%20level.cpp)
+17. Binary Tree to Doubly LL [Binary Tree to Doubly LL.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Binary%20Tree%20to%20Doubly%20LL.cpp)
+18. Top Bottom Left Right View of Binary Tree[Top Bottom Left Right View of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Top%20Bottom%20Left%20Right%20View%20of%20Binary%20Tree.cpp)
+19. Lowest Common Ancestor[Lowest Common Ancestor.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Lowest%20Common%20Ancestor.cpp)
+20. Doubly LL to Binary Tree[DLL to BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Doubly%20LL%20to%20Binary%20Tree.cpp)
+21. Vertical Order Printing of Binary Tree[Vertical Order Printing of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Vertical%20Order%20Printing%20of%20Binary%20Tree.cpp)
+22. Value Balanced Binary Tree[Value Balanced BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Value%20Balanced%20Binary%20Tree.cpp)
+
+### BINARY SEARCH TREE
+
+1. Cheat Sheet to remember things easily. [Binary Search Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Cheat%20Sheet.txt)
+2. Search and Insert in BST [Search and Insert in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Search%20and%20Insert%20in%20BST.cpp)
+3. Deletion from BST [Deletion from BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Deletion%20from%20BST.cpp)
+4. Check if a binary tree is BST or not [Check if a binary tree is BST or not.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Check%20if%20a%20binary%20tree%20is%20BST%20or%20not.cpp)
+5. Inorder predecessor and successor BST[Inorder predecessor and successor BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Inorder%20predecessor%20and%20successor%20%20BST.cpp)
+6. Find k-th smallest element in BST[Find k-th smallest element in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Find%20k-th%20smallest%20element%20in%20BST.cpp)
+7. Correct swapped nodes in BST[Correct swapped nodes in BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Correct%20swapped%2C%20nodes%20in%20BST.cpp)
+8. Sorted LL to BST[Sorted LL to BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Sorted%20LL%20to%20BST.cpp)
+9. Find a pair with given sum in a Balanced BST[Find a pair with given sum in a Balanced BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Find%20a%20pair%20with%20given%20sum%20in%20a%20Balanced%20BST.cpp)
+10. Convert BT to BST[Convert BT to BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Convert%20BT%20to%20BST.cpp)
+11. Merge two BSTs with limited extra space[Merge two BSTs with limited extra space.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Merge%20two%20BSTs%20with%20limited%20extra%20space.cpp)
+12. Sorted Array to Balanced BST[Sorted Array to Balanced BST.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Sorted%20Array%20to%20Balanced%20BST.cpp)
+13. Insert & Deletion from BST- Iterative[Insert & Deletion Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BST/Insert%20%26%20Deletion%20from%20BST-%20Iterative.cpp)
+
+
+
+### AVL TREE (Adelson-Velsky and Landis's tree)
+
+1. Cheat Sheet to remember things easily. [AVL Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Cheat%20Sheet.txt)
+2. Insertion AVL Tree [Insertion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Insertion%20AVL%20Tree.cpp)
+3. Deletion AVL Tree [Deletion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Deletion%20AVL%20Tree.cpp)
+
+
+### TRIE TREE 
+
+1. Cheat Sheet to remember things easily. [Trie Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Cheat%20Sheet.txt)
+2. Insertion & Search Trie Tree [Insertion Trie Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Insertion%20%26%20Search%20Trie.cpp)
+3. Deletion Trie Tree [Deletion Trie Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Deletion%20Trie.cpp)
+
+### RED BLACK TREE 
+
+1. Cheat Sheet to remember things easily. [Red Black Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/RED%20BLACK%20TREE/Cheat%20Sheet.txt)
+2. Insertion RED-BLACK Tree [Insertion RED-BLACK Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/RED%20BLACK%20TREE/Insertion%20RED-BLACK%20Tree.cpp)
+
+### BIT FIDDLING
+
+1. Cheat Sheet to remember things easily. [Bit Fiddling Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BITS/Cheat%20Sheet.txt)
+2. Number of bits required to represent given integer [Bits required to represent](https://github.com/VisheshPatel/PI/blob/master/BITS/Number%20of%20bits%20required%20to%20represent%20given%20integer.cpp)
+3. Set, Clear, Toggle bit MACROS [Set, Clear, Toggle MACROS.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Set%2C%20Clear%2C%20Toggle%20MACROS.cpp)
+4. Convert given number to binary hexadecimal or octal [Convert given number to binary hexadecimal or octal.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Convert%20given%20number%20to%20binary%20hexadecimal%20or%20octal.cpp)
+5. Checking Power of 2 [Checking Power of 2.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Checking%20Power%20of%202.cpp)
+
+### MISCELLANEOUS
+
+1. Cheat Sheet to remember things easily. [Miscellaneous Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Cheat%20Sheet.txt)
+2. Horner’s Method to Evaluate Polynomial [Horner’s Method to Evaluate Polynomial.cpp](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Horner%E2%80%99s%20Method%20to%20Evaluate%20Polynomial.cpp)
+3. Minimum No of Platforms Required for a Railway Station [Minimum Platforms Required.cpp](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Minimum%20No%20of%20Platforms%20Required%20for%20a%20Railway%20Station.cpp)
+4. Factorial of Large Number [Factorial of Large Number.cpp](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Factorial%20of%20Large%20Number.cpp)
+
+
+### GAME & PUZZLE
+
+1. Cheat Sheet to remember things easily. [GAME & PUZZLE Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Cheat%20Sheet.txt)
+2. T-9 Keyboard [T-9 Keyboard.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/T-9%20Keyboard.cpp)
+3. Tower of Hanoi Iterative [Tower of Hanoi Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Tower%20of%20Hanoi%20Iterative.cpp)
+4. Tower of Hanoi Recursive[Tower of Hanoi Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Tower%20of%20Hanoi%20Recursive.cpp)
+
+### ARRAY
+
+1. Cheat Sheet to remember things easily. [Array Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Cheat%20Sheet.txt)
+2. Maximum Sum Subarray [Maximum Sum Subarray.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Maximum%20Sum%20Subarray.cpp)
+3. Maximum of all subarrays of size k in time O(n) [Maximum of all subarrays of size k in time O(n).cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Maximum%20of%20all%20subarrays%20of%20size%20k%20in%20time%20O%28n%29.cpp)
+4. Sort elements by frequency [Sort elements by frequency C++ STL.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Sort%20elements%20by%20frequency%20C%2B%2B%20STL.cpp)
+5. Find Sum Pair Array [Find Sum Pair Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Sum%20Pair%20Array.cpp)
+6. Segregate 0s and 1s in an array [Segregate 0s and 1s in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Segregate%200s%20and%201s%20in%20an%20array.cpp)
+7. Segregate 0s, 1s and 2s in an array [Segregate 0s, 1s and 2s in an array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Segregate%200s%2C%201s%20and%202s%20in%20an%20array.cpp)
+8. First & Last & Count of Occurence of Element [First & Last & Count of Occurence of Element in sorted Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/First%20%26%20Last%20%26%20Count%20of%20Occurence%20of%20Element%20in%20sorted%20Array.cpp)
+9. Find subarray with given sum [Find subarray with given sum.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20subarray%20with%20given%20sum.cpp)
+10. Sort elements by frequency[Sort elements by frequency C++ STL.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Sort%20elements%20by%20frequency%20C%2B%2B%20STL.cpp)
+11. Kth Largest (Or Smallest) Element in Array[Kth Largest (Or Smallest) Element in Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Kth%20Largest%20%28Or%20Smallest%29%20Element%20in%20Array.cpp)
+12. Find the max in first increasing and then decreasing array[Find the max in first increasing and then decreasing array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20max%20in%20%20first%20increasing%20and%20then%20decreasing%20array.cpp)
+13. Find how many times sorted array rotated[Find how many times sorted array rotated.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20how%20many%20times%20sorted%20array%20rotated.cpp)
+14. Find Element in Sorted Rotated Array[Find Element in Sorted Rotated Array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Element%20in%20Sorted%20Rotated%20Array.cpp)
+15. Trapping Rain Water[Trapping Rain Water.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Trapping%20Rain%20Water.cpp)
+16. Arrange given numbers to form the biggest no[Arrange given numbers to form the biggest no.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Arrange%20given%20numbers%20to%20form%20the%20biggest%20no.cpp)
+17. Find Triplet for given sum[Find Triplet for given sum.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Triplet%20for%20given%20sum.cpp)
+18. Minimum Length Unsorted Sub-array[Minimum Length Unsorted Sub-array.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Minimum%20Length%20Unsorted%20Sub-array.cpp)
+19. Largest Sub-Array with Equal no of 1s & 0s[Largest Sub-Array with Equal no of 1s & 0s.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Largest%20Sub-Array%20with%20Equal%20no%20of%201s%20%26%200s.cpp)
+20. Permutations of a given string- Iterative[Print all distinct permutations of a given string- Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20all%20distinct%20permutations%20of%20a%20given%20string-%20Iterative.cpp)
+21. Permutations of a given string- Recursive[Print all permutations of a given string- Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20all%20permutations%20of%20a%20given%20string-%20Recursive.cpp)
+22. Print k Combination of Array size n[Print k Combination of Array size n.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Print%20k%20Combination%20of%20Array%20size%20n.cpp)
+23. Find a sorted subsequence of size 3 in linear time[Find a sorted subsequence of size 3 in linear time.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20a%20sorted%20subsequence%20of%20size%203%20in%20linear%20time.cpp)
+24. Two elements whose sum is closest to zero[Two elements whose sum is closest to zero.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Two%20elements%20whose%20sum%20is%20closest%20to%20zero.cpp)
+25. Minimum number of jumps to reach end[Minimum number of jumps to reach end.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Minimum%20number%20of%20jumps%20to%20reach%20end.cpp)
+26. Given an array arr[], find the maximum j – i such that arr[j] arr[i][Given an array arr[], find the maximum j – i such that arr[j] arr[i].cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Given%20an%20array%20arr[]%2C%20find%20the%20maximum%20j%20%E2%80%93%20i%20such%20that%20arr[j]%20%20arr[i].cpp)
+27. NGE[Next Greater Element.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Next%20Greater%20Element.cpp)
