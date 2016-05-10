@@ -147,6 +147,8 @@
 1. Cheat Sheet to remember things easily [Matrix Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Cheat%20Sheet.txt)
 2. Multiply 2 Matrix [Multiply 2 Matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Multiply%202%20Matrix.cpp)
 3. Print Matrix Spirally [Print Matrix Spirally.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20Matrix%20Spirally.cpp)
+4. Transposeize matrix transpose.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Inplace%20M%20x%20N%20size%20matrix%20transpose.cpp)
+5. Print unique rows [Print unique rows in a given boolean matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20unique%20rows%20in%20a%20given%20boolean%20matrix.cpp)
 
 
 ### BINARY TREE
