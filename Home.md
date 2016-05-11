@@ -150,6 +150,7 @@
 4. Transpos[Inplace Matrix transpose.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Inplace%20M%20x%20N%20size%20matrix%20transpose.cpp)
 5. Print unique rows [Print unique rows in a given boolean matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20unique%20rows%20in%20a%20given%20boolean%20matrix.cpp)
 6. Print Matrix Diagonally [Print Matrix Diagonally.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20Matrix%20Diagonally.cpp)
+7. Print all elements in sorted order[Print all elements in sorted order from row and column wise sorted matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20all%20elements%20in%20sorted%20order%20from%20row%20and%20column%20wise%20sorted%20matrix.cpp)
 
 
 ### BINARY TREE
