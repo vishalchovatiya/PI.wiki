@@ -156,6 +156,7 @@
 5. Print unique rows [Print unique rows in a given boolean matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20unique%20rows%20in%20a%20given%20boolean%20matrix.cpp)
 6. Print Matrix Diagonally [Print Matrix Diagonally.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20Matrix%20Diagonally.cpp)
 7. Print all elements in sorted order[Print all elements in sorted order from row and column wise sorted matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20all%20elements%20in%20sorted%20order%20from%20row%20and%20column%20wise%20sorted%20matrix.cpp)
+8. Count number of islands where every island is row-wise and column-wise separated[Count number of islands.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Count%20number%20of%20islands%20where%20every%20island%20is%20row-wise%20and%20column-wise%20separated.cpp)
 
 
 ### BINARY TREE
