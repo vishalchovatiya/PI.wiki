@@ -157,6 +157,7 @@
 6. Print Matrix Diagonally [Print Matrix Diagonally.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20Matrix%20Diagonally.cpp)
 7. Print all elements in sorted order[Print all elements in sorted order from row and column wise sorted matrix.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Print%20all%20elements%20in%20sorted%20order%20from%20row%20and%20column%20wise%20sorted%20matrix.cpp)
 8. Count number of islands where every island is row-wise and column-wise separated[Count number of islands.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Count%20number%20of%20islands%20where%20every%20island%20is%20row-wise%20and%20column-wise%20separated.cpp)
+9. Replace O with X in MAtrix [Given a matrix of ‘O’ and ‘X’, replace ‘O’ with ‘X’ if surrounded by ‘X’.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Given%20a%20matrix%20of%20%E2%80%98O%E2%80%99%20and%20%E2%80%98X%E2%80%99%2C%20replace%20%E2%80%98O%E2%80%99%20with%20%E2%80%98X%E2%80%99%20if%20surrounded%20by%20%E2%80%98X%E2%80%99.cpp)
 
 
 ### BINARY TREE
