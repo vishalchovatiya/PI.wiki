@@ -159,7 +159,7 @@
 8. Count number of islands where every island is row-wise and column-wise separated[Count number of islands.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Count%20number%20of%20islands%20where%20every%20island%20is%20row-wise%20and%20column-wise%20separated.cpp)
 9. Replace O with X in MAtrix [Given a matrix of ‘O’ and ‘X’, replace ‘O’ with ‘X’ if surrounded by ‘X’.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Given%20a%20matrix%20of%20%E2%80%98O%E2%80%99%20and%20%E2%80%98X%E2%80%99%2C%20replace%20%E2%80%98O%E2%80%99%20with%20%E2%80%98X%E2%80%99%20if%20surrounded%20by%20%E2%80%98X%E2%80%99.cpp)
 10. Largest rectangle of 1’s[Find the largest rectangle of 1’s with swapping of columns allowed.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Find%20the%20largest%20rectangle%20of%201%E2%80%99s%20with%20swapping%20of%20columns%20allowed.cpp)
-11. Rotation of Matrix by 90 degree [n Place rotation of Matrix by 90 degree.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/In%20Place%20rotation%20of%20Matrix%20by%2090%20degree.cpp)
+11. Rotation of Matrix by 90 degree [In Place rotation of Matrix by 90 degree.cpp](https://github.com/VisheshPatel/PI/blob/master/MATRIX/In%20Place%20rotation%20of%20Matrix%20by%2090%20degree.cpp)
 
 ### BINARY TREE
 
