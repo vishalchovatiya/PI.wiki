@@ -5,9 +5,6 @@
 
 ### Theoretical Questions[Theoretical Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Theoretical%20Questions.txt)
 
-### C++ Template for Competitive Programming[Template for Competitive Programming.cpp](https://github.com/VisheshPatel/PI/blob/master/C%2B%2B%20Template%20for%20Competitive%20Programming.cpp)
-
-
 ### Min & Max HEAP Using C++ STL
 
 1. PriorityQueue. [PriorityQueue using C++ STL.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/PriorityQueue%20using%20C%2B%2B%20STL.cpp)
