@@ -5,10 +5,6 @@
 
 ### Theoretical Questions[Theoretical Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Theoretical%20Questions.txt)
 
-### Min & Max HEAP Using C++ STL
-
-1. PriorityQueue. [PriorityQueue using C++ STL.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/PriorityQueue%20using%20C%2B%2B%20STL.cpp)
-
 
 ### GRAPH
 
