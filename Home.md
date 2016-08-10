@@ -271,3 +271,4 @@
 25. Minimum number of jumps to reach end[Minimum number of jumps to reach end.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Minimum%20number%20of%20jumps%20to%20reach%20end.cpp)
 26. Given an array arr[], find the maximum j – i such that arr[j] arr[i][Given an array arr[], find the maximum j – i such that arr[j] arr[i].cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Given%20an%20array%20arr[]%2C%20find%20the%20maximum%20j%20%E2%80%93%20i%20such%20that%20arr[j]%20%20arr[i].cpp)
 27. NGE[Next Greater Element.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Next%20Greater%20Element.cpp)
+28. [Find the largest multiple of 3.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20largest%20multiple%20of%203.cpp)
