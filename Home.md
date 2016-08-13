@@ -102,7 +102,6 @@
 3. Implement Circular Queue Using Array [Implement Circular Queue Using Array.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Implement%20Circular%20Queue%20Using%20Array.cpp)
 4. Priority Queue [PriorityQueue.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/PriorityQueue.cpp)
 5. [Find the first circular tour that visits all petrol pumps.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Find%20the%20first%20circular%20tour%20that%20visits%20all%20petrol%20pumps.cpp)
-5. [Find the first circular tour that visits all petrol pumps.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Find%20the%20first%20circular%20tour%20that%20visits%20all%20petrol%20pumps.cpp)
 6. [Minimum time required to rot all oranges.cpp](https://github.com/VisheshPatel/PI/blob/master/QUEUE/Minimum%20time%20required%20to%20rot%20all%20oranges.cpp)
 
 
