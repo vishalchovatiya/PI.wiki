@@ -214,6 +214,10 @@
 2. Insertion & Search Trie Tree [Insertion Trie Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Insertion%20%26%20Search%20Trie.cpp)
 3. Deletion Trie Tree [Deletion Trie Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/TRIE/Deletion%20Trie.cpp)
 
+### TERNARY SEARCH TREE 
+
+1. Insertion, Search & Traverse TST [Tearnary Search Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/Ternary-Search-Tree/Insertion%2CTraversal%2CDeletion.cpp)
+
 ### RED BLACK TREE 
 
 1. Cheat Sheet to remember things easily. [Red Black Tree Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/TREE/RED%20BLACK%20TREE/Cheat%20Sheet.txt)
