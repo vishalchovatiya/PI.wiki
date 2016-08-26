@@ -73,7 +73,9 @@
 10. Domino Solitaire [Domino Solitaire.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Domino%20Solitaire.cpp)
 11. Grid Path [Grid Path.cpp](https://github.com/VisheshPatel/PI/blob/master/DYNAMIC%20PROGRAMMING/Grid%20Path.cpp)
 
+### BACKTRACKING
 
+1. Place N Queens in NxN Chess Board[N Queens.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/N%20Queens%20Problem.cpp)
 
 ### SEARCHING
 
