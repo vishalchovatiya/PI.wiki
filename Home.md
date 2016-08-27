@@ -184,6 +184,8 @@
 21. Vertical Order Printing of Binary Tree[Vertical Order Printing of Binary Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Vertical%20Order%20Printing%20of%20Binary%20Tree.cpp)
 22. Value Balanced Binary Tree[Value Balanced BT.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Value%20Balanced%20Binary%20Tree.cpp)
 23. [Threaded Binary Tree](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Threaded%20Binary%20Tree.cpp)
+23. [Morris Traversal In-Order Way](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Morris%20Traversal%20In-Order%20Way.cpp)
+23. [Morris Traversal Pre-Order Way](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Morris%20Traversal%20Pre-Order%20Way.cpp)
 
 ### BINARY SEARCH TREE
 
