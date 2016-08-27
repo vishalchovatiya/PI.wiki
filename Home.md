@@ -186,6 +186,7 @@
 23. [Threaded Binary Tree](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Threaded%20Binary%20Tree.cpp)
 23. [Morris Traversal In-Order Way](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Morris%20Traversal%20In-Order%20Way.cpp)
 23. [Morris Traversal Pre-Order Way](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Morris%20Traversal%20Pre-Order%20Way.cpp)
+24. [Post Order Single Stack Iterative](https://github.com/VisheshPatel/PI/blob/master/TREE/BT/Post%20Order%20Single%20Stack%20Iterative.cpp)
 
 ### BINARY SEARCH TREE
 
