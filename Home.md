@@ -282,3 +282,4 @@
 26. Given an array arr[], find the maximum j – i such that arr[j] arr[i][Given an array arr[], find the maximum j – i such that arr[j] arr[i].cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Given%20an%20array%20arr[]%2C%20find%20the%20maximum%20j%20%E2%80%93%20i%20such%20that%20arr[j]%20%20arr[i].cpp)
 27. NGE[Next Greater Element.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Next%20Greater%20Element.cpp)
 28. [Find the largest multiple of 3.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20largest%20multiple%20of%203.cpp)
+29. [Check if an array can be divided into pairs whose sum is divisible by k.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Check%20if%20an%20array%20can%20be%20divided%20into%20pairs%20whose%20sum%20is%20divisible%20by%20k.cpp)
