@@ -40,7 +40,7 @@
 7. Heap Sort. [Heap Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Heap%20Sort.cpp)
 8. Counting Sort. [Counting Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Counting%20Sort.cpp)
 9. Radix Sort [Radix Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Radix%20Sort.cpp)
-
+10. Bucket Sort [Bucket Sort.cpp](https://github.com/VisheshPatel/PI/blob/master/SORTING/Bucket%20Sort.cpp)
 
 ### DIVIDE & CONQUER
 
