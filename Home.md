@@ -28,6 +28,7 @@
 18. DFS Traversal Iterative [DFS Traversal Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/DFS%20Traversal%20Iterative.cpp)
 19. TOPOLOGICAL Sort (DFS) Iterative[TOPOLOGICAL Sort (DFS) Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/TOPOLOGICAL%20Sort%20%28DFS%29%20%20Iterative.cpp)
 20. Longest Path DAG [Longest Path DAG.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Longest%20Path%20DAG.cpp)
+21. [Mother Vertex](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Mother%20Vertex.cpp)
 
 ### SORTING
 
