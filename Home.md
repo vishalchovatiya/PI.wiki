@@ -77,8 +77,9 @@
 ### BACKTRACKING
 
 1. Place N Queens in NxN Chess Board[N Queens.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/N%20Queens%20Problem.cpp)
-2. Find Knight Tour on NxN Chess Board[Knight Tour](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Knight%20Tour.cpp)
+2. Find Knight Tour on NxN Chess Board[Knight Tour.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Knight%20Tour.cpp)
 3. Rat in Maze DFS[Rat in Maze.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Rat%20in%20Maze.cpp)
+5. [Hamiltonian Path & Cycle.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Hamiltonian%20Path%20%26%20Cycle.cpp)
 
 ### SEARCHING
 
