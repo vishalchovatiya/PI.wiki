@@ -219,6 +219,9 @@
 2. Insertion AVL Tree [Insertion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Insertion%20AVL%20Tree.cpp)
 3. Deletion AVL Tree [Deletion AVL Tree.cpp](https://github.com/VisheshPatel/PI/blob/master/TREE/AVL/Deletion%20AVL%20Tree.cpp)
 
+### Treap
+1. [Treap Iterative](https://github.com/VisheshPatel/PI/blob/master/TREE/TREAP/Treap%20Iterative.cpp)
+
 
 ### TRIE TREE 
 
