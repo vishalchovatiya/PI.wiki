@@ -221,7 +221,7 @@
 
 ### Treap
 1. [Treap Iterative](https://github.com/VisheshPatel/PI/blob/master/TREE/TREAP/Treap%20Iterative.cpp)
-
+2. [Implicit Treap](https://github.com/VisheshPatel/PI/blob/master/TREE/TREAP/Implicit%20Treap.cpp)
 
 ### TRIE TREE 
 
