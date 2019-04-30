@@ -260,6 +260,7 @@
 2. T-9 Keyboard [T-9 Keyboard.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/T-9%20Keyboard.cpp)
 3. Tower of Hanoi Iterative [Tower of Hanoi Iterative.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Tower%20of%20Hanoi%20Iterative.cpp)
 4. Tower of Hanoi Recursive[Tower of Hanoi Recursive.cpp](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Tower%20of%20Hanoi%20Recursive.cpp)
+5. [Game of Hex Monte Carlo simulation AI](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Game%20of%20Hex%20Monte%20Carlo%20simulation%20AI.cpp)
 
 ### ARRAY
 
