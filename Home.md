@@ -5,6 +5,9 @@
 
 ### Theoretical Questions[Theoretical Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Theoretical%20Questions.txt)
 
+### MATH
+
+1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt]()
 
 ### GRAPH
 
