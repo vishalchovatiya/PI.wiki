@@ -102,7 +102,7 @@
 5. Implement Stack Using Queue [Implement Stack Using Queue.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Implement%20Stack%20Using%20Queue.cpp)
 6. Given a string with unbalanced brackets how do you remove minimum number of extra brackets so that you are left with balanced brackets in the string [Balanced brackets in the string.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Balanced%20brackets%20in%20the%20string.cpp)
 7. Infix to Post-fix conversion [Infix to Postfix.cpp](https://github.com/VisheshPatel/PI/blob/master/STACK/Infix%20to%20Postfix.cpp)
-
+8. [Problem of monolithic stack](https://github.com/VisheshPatel/PI/blob/master/STACK/Problem%20of%20monolithic%20stack.cpp)
 
 ### QUEUE
 
