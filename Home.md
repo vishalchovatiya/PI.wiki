@@ -91,6 +91,7 @@
 3. Find how many times sorted array rotated[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20how%20many%20times%20sorted%20array%20rotated.cpp)
 4. Find Element in Sorted Rotated Array[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20Element%20in%20Sorted%20Rotated%20Array.cpp)
 5. Find the max in first increasing and then decreasing array[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20max%20in%20%20first%20increasing%20and%20then%20decreasing%20array.cpp)
+6. [Find the square root of given no using binary search](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Find%20the%20square%20root%20of%20given%20no%20using%20binary%20search.cpp)
 
 
 ### STACK
