@@ -8,6 +8,7 @@
 ### MATH
 
 1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt]()
+2. TODO [Birthday Paradox](https://github.com/VisheshPatel/PI/blob/master/MATH/Birthday%20Paradox.cpp)
 
 ### GRAPH
 
