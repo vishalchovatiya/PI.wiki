@@ -245,9 +245,10 @@
 
 ### INTERVAL TREE
 1. [Overlapping interval count](https://github.com/VisheshPatel/PI/blob/master/TREE/INTERVAL_TREE/overlapping%20interval%20count.cpp)
+
 ### BIT FIDDLING
 
-1. Cheat Sheet to remember things easily. [Bit Fiddling Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/BITS/Cheat%20Sheet.txt)
+1. [Notes](https://github.com/VisheshPatel/PI/blob/master/BITS/Notes.md)
 2. Number of bits required to represent given integer [Bits required to represent](https://github.com/VisheshPatel/PI/blob/master/BITS/Number%20of%20bits%20required%20to%20represent%20given%20integer.cpp)
 3. Set, Clear, Toggle bit MACROS [Set, Clear, Toggle MACROS.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Set%2C%20Clear%2C%20Toggle%20MACROS.cpp)
 4. Convert given number to binary hexadecimal or octal [Convert given number to binary hexadecimal or octal.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Convert%20given%20number%20to%20binary%20hexadecimal%20or%20octal.cpp)
