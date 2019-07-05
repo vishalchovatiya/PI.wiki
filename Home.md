@@ -254,6 +254,7 @@
 4. Convert given number to binary hexadecimal or octal [Convert given number to binary hexadecimal or octal.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Convert%20given%20number%20to%20binary%20hexadecimal%20or%20octal.cpp)
 5. Checking Power of 2 [Checking Power of 2.cpp](https://github.com/VisheshPatel/PI/blob/master/BITS/Checking%20Power%20of%202.cpp)
 6. TODO[Unique Number-III](https://github.com/VisheshPatel/PI/blob/master/BITS/Unique%20Number-III.cpp)
+7. TODO[INCREDIBLE HULK](https://github.com/VisheshPatel/PI/blob/master/BITS/INCREDIBLE%20HULK.cpp)
 
 ### MISCELLANEOUS
 
