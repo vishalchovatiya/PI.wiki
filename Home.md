@@ -9,7 +9,7 @@
 
 1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt]()
 2. TODO [Birthday Paradox](https://github.com/VisheshPatel/PI/blob/master/MATH/Birthday%20Paradox.cpp)
-3. TODO[How many no less 1000 is divisible by 2,3 & 5](https://github.com/VisheshPatel/PI/blob/master/MATH/How%20many%20no%20less%201000%20is%20divisible%20by%202%2C3%20%26%205.cpp)
+3. [How many no less 1000 is divisible by 2,3 & 5](https://github.com/VisheshPatel/PI/blob/master/MATH/How%20many%20no%20less%20than%201000%20are%20divisible%20by%202,3%20&%205.cpp)
 
 ### GRAPH
 
