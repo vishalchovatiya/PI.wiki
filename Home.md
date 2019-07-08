@@ -153,7 +153,7 @@
 2. Check for Anagram Property of Strings [Check for Anagram Property of Strings.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Check%20for%20Anagram%20Property%20of%20Strings.cpp)
 3. Find the depth of letters in a string [Find the depth of letters in a string.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Find%20the%20depth%20of%20letters%20in%20a%20string.cpp)
 4. Centralize the phrase for given line capacity [Centralize the phrase for given line capacity.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Centralize%20the%20phrase%20for%20given%20line%20capacity.cpp)
-
+5. [generate all subset of given string](https://github.com/VisheshPatel/PI/blob/master/STRINGS/generate%20all%20subset%20of%20given%20string.cpp)
 ### MATRIX
 
 1. Cheat Sheet to remember things easily [Matrix Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Cheat%20Sheet.txt)
