@@ -13,6 +13,7 @@
 4. TODO[Linear recurrence, matrix exponentiation & fibonacci sequence](https://github.com/VisheshPatel/PI/blob/master/MATH/Linear%20recurrence%2C%20matrix%20exponentiation%20%26%20fibonacci%20sequence.cpp)
 5. [Matrix data structure](https://github.com/VisheshPatel/PI/blob/master/MATH/matrix%20data%20structure.md)
 6. [All prime no upto N, Sieve of Eratosthenes](https://github.com/VisheshPatel/PI/blob/master/MATH/All%20prime%20no%20upto%20N.cpp)
+7. [All prime no between x & y, Segmented Sieve](https://github.com/VisheshPatel/PI/blob/master/MATH/All%20prime%20between%20x%20%26%20y.cpp)
 
 ### GRAPH
 
