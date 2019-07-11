@@ -7,7 +7,7 @@
 
 ### MATH
 
-1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt]()
+1. [Cheat Sheet.md](https://github.com/VisheshPatel/PI/blob/master/MATH/Cheat%20Sheet.md)
 2. TODO [Birthday Paradox](https://github.com/VisheshPatel/PI/blob/master/MATH/Birthday%20Paradox.cpp)
 3. [How many no less 1000 is divisible by 2,3 & 5](https://github.com/VisheshPatel/PI/blob/master/MATH/How%20many%20no%20less%20than%201000%20are%20divisible%20by%202,3%20&%205.cpp)
 4. TODO[Linear recurrence, matrix exponentiation & fibonacci sequence](https://github.com/VisheshPatel/PI/blob/master/MATH/Linear%20recurrence%2C%20matrix%20exponentiation%20%26%20fibonacci%20sequence.cpp)
