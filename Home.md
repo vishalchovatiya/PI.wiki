@@ -12,6 +12,7 @@
 3. [How many no less 1000 is divisible by 2,3 & 5](https://github.com/VisheshPatel/PI/blob/master/MATH/How%20many%20no%20less%20than%201000%20are%20divisible%20by%202,3%20&%205.cpp)
 4. TODO[Linear recurrence, matrix exponentiation & fibonacci sequence](https://github.com/VisheshPatel/PI/blob/master/MATH/Linear%20recurrence%2C%20matrix%20exponentiation%20%26%20fibonacci%20sequence.cpp)
 5. [Matrix data structure](https://github.com/VisheshPatel/PI/blob/master/MATH/matrix%20data%20structure.md)
+6. [All prime no upto N, Sieve of Eratosthenes](https://github.com/VisheshPatel/PI/blob/master/MATH/All%20prime%20no%20upto%20N.cpp)
 
 ### GRAPH
 
