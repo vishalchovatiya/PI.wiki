@@ -1,10 +1,5 @@
 ## Full list of PI questions
 
-
-### Best Interview Questions that judge experienced C C++ developer[Best Interview Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Best%20Interview%20Questions%20that%20judge%20experienced%20C%20C%2B%2B%20developer.txt)
-
-### Theoretical Questions[Theoretical Questions.txt](https://github.com/VisheshPatel/PI/blob/master/Theoretical%20Questions.txt)
-
 ### MATH
 
 1. [Cheat Sheet.md](https://github.com/VisheshPatel/PI/blob/master/MATH/Cheat%20Sheet.md)
