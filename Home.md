@@ -10,6 +10,7 @@
 6. [All prime no upto N, Sieve of Eratosthenes](https://github.com/VisheshPatel/PI/blob/master/MATH/All%20prime%20no%20upto%20N.cpp)
 7. [All prime no between x & y, Segmented Sieve](https://github.com/VisheshPatel/PI/blob/master/MATH/All%20prime%20between%20x%20%26%20y.cpp)
 8. [binary exponentiation with & without mod](https://github.com/VisheshPatel/PI/blob/master/MATH/binary%20exponentiation%20with%20%26%20without%20mod.cpp)
+9. [extended euclidean algo](https://github.com/VisheshPatel/PI/blob/master/MATH/extended%20euclidean%20algo.cpp)
 
 ### GRAPH
 
