@@ -13,6 +13,7 @@
 9. [MMI or extended euclidean algo](https://github.com/VisheshPatel/PI/blob/master/MATH/MMI%20or%20extended%20euclidean%20algo.cpp)
 10. [sum of all divisor of given no](https://github.com/VisheshPatel/PI/blob/master/MATH/sum%20of%20all%20divisor%20of%20given%20no.cpp)
 11. [prime factors of the given number](https://github.com/VisheshPatel/PI/blob/master/MATH/prime%20factors%20of%20given%20number.cpp)
+12. [MMI or Fermat's little theorem](https://github.com/VisheshPatel/PI/blob/master/MATH/MMI%20or%20Fermat's%20little%20theorem.cpp)
 
 ### GRAPH
 
