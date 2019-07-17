@@ -12,6 +12,7 @@
 8. [binary exponentiation with & without mod](https://github.com/VisheshPatel/PI/blob/master/MATH/binary%20exponentiation%20with%20%26%20without%20mod.cpp)
 9. [extended euclidean algo](https://github.com/VisheshPatel/PI/blob/master/MATH/extended%20euclidean%20algo.cpp)
 10. [sum of all divisor of given no](https://github.com/VisheshPatel/PI/blob/master/MATH/sum%20of%20all%20divisor%20of%20given%20no.cpp)
+11. [prime factors of the given number](https://github.com/VisheshPatel/PI/blob/master/MATH/prime%20factors%20of%20given%20number.cpp)
 
 ### GRAPH
 
