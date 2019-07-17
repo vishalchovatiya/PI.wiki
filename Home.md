@@ -13,8 +13,6 @@
 9. [extended euclidean algo](https://github.com/VisheshPatel/PI/blob/master/MATH/extended%20euclidean%20algo.cpp)
 10.[sum of all divisor of given no](https://github.com/VisheshPatel/PI/blob/master/MATH/sum%20of%20all%20divisor%20of%20given%20no.cpp)
 
-
-
 ### GRAPH
 
 1. Cheat Sheet to remember things easily. [Graph Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Cheat%20Sheet.txt)
