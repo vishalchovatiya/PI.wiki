@@ -14,6 +14,7 @@
 10. [sum of all divisor of given no](https://github.com/VisheshPatel/PI/blob/master/MATH/sum%20of%20all%20divisor%20of%20given%20no.cpp)
 11. [prime factors of the given number](https://github.com/VisheshPatel/PI/blob/master/MATH/prime%20factors%20of%20given%20number.cpp)
 12. [MMI or Fermat's little theorem](https://github.com/VisheshPatel/PI/blob/master/MATH/MMI%20or%20Fermat's%20little%20theorem.cpp)
+13. [number of divisor of large number](https://github.com/VisheshPatel/PI/blob/master/MATH/number%20of%20divisor%20of%20large%20number.cpp)
 
 ### GRAPH
 
