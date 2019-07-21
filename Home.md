@@ -15,7 +15,7 @@
 11. [prime factors of the given number](https://github.com/VisheshPatel/PI/blob/master/MATH/prime%20factors%20of%20given%20number.cpp)
 12. [MMI or Fermat's little theorem](https://github.com/VisheshPatel/PI/blob/master/MATH/MMI%20or%20Fermat's%20little%20theorem.cpp)
 13. [number of prime divisor of large number](https://github.com/VisheshPatel/PI/blob/master/MATH/number%20of%20prime%20divisor%20of%20large%20number.cpp)
-14 (Euler’s Totient function for all numbers smaller than or equal to n)[https://github.com/VisheshPatel/PI/blob/master/MATH/Euler%E2%80%99s%20Totient%20function%20for%20all%20numbers%20smaller%20than%20or%20equal%20to%20n.cpp]
+14. (Euler’s Totient function for all numbers smaller than or equal to n)[https://github.com/VisheshPatel/PI/blob/master/MATH/Euler%E2%80%99s%20Totient%20function%20for%20all%20numbers%20smaller%20than%20or%20equal%20to%20n.cpp]
 
 ### GRAPH
 
