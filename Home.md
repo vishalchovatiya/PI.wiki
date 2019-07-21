@@ -262,6 +262,7 @@
 6. [Unique Number-III](https://github.com/VisheshPatel/PI/blob/master/BITS/Unique%20Number-III.cpp)
 7. TODO[INCREDIBLE HULK](https://github.com/VisheshPatel/PI/blob/master/BITS/INCREDIBLE%20HULK.cpp)
 8. [No of set bits(EFFICIENT)](https://github.com/VisheshPatel/PI/blob/master/BITS/No%20of%20set%20bits(EFFICIENT).cpp)
+9. [generate subset of given list](https://github.com/VisheshPatel/PI/blob/master/BITS/generate%20subset%20of%20given%20list.cpp)
 
 ### MISCELLANEOUS
 
