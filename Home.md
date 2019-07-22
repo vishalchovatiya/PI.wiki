@@ -2,7 +2,7 @@
 
 ### MATH
 
-1. 
+1. NOTES
 - [Number Theory Cheat Sheet](https://github.com/VisheshPatel/PI/blob/master/MATH/Number%20Theory%20Cheat%20Sheet.md)
 - [Combinatorics Cheat Sheet](https://github.com/VisheshPatel/PI/blob/master/MATH/Combinatorics%20Cheat%20Sheet.md)
 2. TODO [Birthday Paradox](https://github.com/VisheshPatel/PI/blob/master/MATH/Birthday%20Paradox.cpp)
