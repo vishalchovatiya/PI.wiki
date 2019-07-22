@@ -20,7 +20,7 @@
 14. [Euler's Totient function for all numbers smaller than or equal to n](https://github.com/VisheshPatel/PI/blob/master/MATH/Euler%E2%80%99s%20Totient%20function%20for%20all%20numbers%20smaller%20than%20or%20equal%20to%20n.cpp)
 15. [Calculate value of nCr(combination), Binomial Coefficients](https://github.com/VisheshPatel/PI/blob/master/MATH/Calculate%20value%20of%20nCr(combination)%2C%20Binomial%20Coefficients.cpp)
 16. [Pascal's Triangle](https://github.com/VisheshPatel/PI/blob/master/MATH/Pascal's%20Triangle.cpp)
-17. [nCr % 1000000007](https://github.com/VisheshPatel/PI/blob/master/MATH/nCr%20mod%201000000007.cpp)
+17. [Large nCr % 1000000007](https://github.com/VisheshPatel/PI/blob/master/MATH/nCr%20mod%201000000007.cpp)
 
 
 
