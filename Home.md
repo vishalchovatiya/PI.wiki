@@ -21,7 +21,7 @@
 15. [Calculate value of nCr(combination), Binomial Coefficients](https://github.com/VisheshPatel/PI/blob/master/MATH/Calculate%20value%20of%20nCr(combination)%2C%20Binomial%20Coefficients.cpp)
 16. [Pascal's Triangle](https://github.com/VisheshPatel/PI/blob/master/MATH/Pascal's%20Triangle.cpp)
 17. [Large nCr % 1000000007](https://github.com/VisheshPatel/PI/blob/master/MATH/nCr%20mod%201000000007.cpp)
-
+18. [Chinese Remainder Theorem](https://github.com/VisheshPatel/PI/blob/master/MATH/Chinese%20Remainder%20Theorem.cpp)
 
 
 ### GRAPH
