@@ -281,6 +281,8 @@
 4. Factorial of Large Number [Factorial of Large Number.cpp](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Factorial%20of%20Large%20Number.cpp)
 5. Merge Sort Analysis [Merge Sort Analysis.md](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Merge%20Sort%20Analysis.md)
 6. [bigint data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/bigint%20data%20structure.cpp)
+7. [binary tree for integers](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/binary%20tree%20for%20integers.cpp)
+
 ### GAME & PUZZLE
 
 1. Cheat Sheet to remember things easily. [GAME & PUZZLE Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/GAME%20%26%20PUZZLE/Cheat%20Sheet.txt)
