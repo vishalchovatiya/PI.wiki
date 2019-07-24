@@ -324,3 +324,4 @@
 29. [Check if an array can be divided into pairs whose sum is divisible by k.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Check%20if%20an%20array%20can%20be%20divided%20into%20pairs%20whose%20sum%20is%20divisible%20by%20k.cpp)
 30. [Find the largest subarray with 0 sum.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20largest%20subarray%20with%200%20sum.cpp)
 31. [Largest subarray with equal number of 0s and 1s.cpp](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Largest%20subarray%20with%20equal%20number%20of%200s%20and%201s.cpp)
+32. [MAX XOR ARRAY](https://github.com/VisheshPatel/PI/blob/master/ARRAY/MAX%20XOR%20ARRAY.cpp)
