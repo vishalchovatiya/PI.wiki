@@ -23,6 +23,7 @@
 17. [Large nCr % 1000000007](https://github.com/VisheshPatel/PI/blob/master/MATH/nCr%20mod%201000000007.cpp)
 18. [Chinese Remainder Theorem](https://github.com/VisheshPatel/PI/blob/master/MATH/Chinese%20Remainder%20Theorem.cpp)
 19. [GCD of two or more elements](https://github.com/VisheshPatel/PI/blob/master/MATH/GCD%20of%20two%20or%20more%20elements.cpp)
+20. [Magic Fractions, Prime factoriazation of Factorial](https://github.com/VisheshPatel/PI/blob/master/MATH/Magic%20Fractions%2C%20Prime%20factoriazation%20of%20Factorial.cpp)
 
 
 ### GRAPH
