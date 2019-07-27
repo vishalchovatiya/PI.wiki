@@ -24,7 +24,7 @@
 18. [Chinese Remainder Theorem](https://github.com/VisheshPatel/PI/blob/master/MATH/Chinese%20Remainder%20Theorem.cpp)
 19. [GCD of two or more elements](https://github.com/VisheshPatel/PI/blob/master/MATH/GCD%20of%20two%20or%20more%20elements.cpp)
 20. [Magic Fractions, Prime factoriazation of Factorial](https://github.com/VisheshPatel/PI/blob/master/MATH/Magic%20Fractions%2C%20Prime%20factoriazation%20of%20Factorial.cpp)
-
+21. [Given sum S, find largest integer whose factors sum equal to S](https://github.com/VisheshPatel/PI/blob/master/MATH/Given%20sum%20S%2C%20find%20largest%20integer%20whose%20factors%20sum%20equal%20to%20S.cpp)
 
 ### GRAPH
 
