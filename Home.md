@@ -26,6 +26,7 @@
 20. [Magic Fractions, Prime factoriazation of Factorial](https://github.com/VisheshPatel/PI/blob/master/MATH/Magic%20Fractions%2C%20Prime%20factoriazation%20of%20Factorial.cpp)
 21. [Given sum S, find largest integer whose factors sum equal to S](https://github.com/VisheshPatel/PI/blob/master/MATH/Given%20sum%20S%2C%20find%20largest%20integer%20whose%20factors%20sum%20equal%20to%20S.cpp)
 22. [Even & Odd divisor's sum](https://github.com/VisheshPatel/PI/blob/master/MATH/Even%20%26%20Odd%20divisor's%20sum.cpp)
+23. [Count no of binary string with no consecutive 1s](https://github.com/VisheshPatel/PI/blob/master/MATH/Count%20no%20of%20binary%20string%20with%20no%20consecutive%201s.cpp)
 
 ### GRAPH
 
