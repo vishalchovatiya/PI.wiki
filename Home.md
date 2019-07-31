@@ -102,6 +102,7 @@
 2. Find Knight Tour on NxN Chess Board[Knight Tour.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Knight%20Tour.cpp)
 3. Rat in Maze DFS[Rat in Maze.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Rat%20in%20Maze.cpp)
 5. [Hamiltonian Path & Cycle.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Hamiltonian%20Path%20%26%20Cycle.cpp)
+6. [Generate balanced parenthesis for given n](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Generate%20balanced%20parenthesis%20for%20given%20n.cpp)
 
 ### SEARCHING
 
