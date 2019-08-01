@@ -104,6 +104,8 @@
 5. [Hamiltonian Path & Cycle.cpp](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Hamiltonian%20Path%20%26%20Cycle.cpp)
 6. [Generate balanced parenthesis for given n](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Generate%20balanced%20parenthesis%20for%20given%20n.cpp)
 7. [Count no of binary string with no consecutive 1s](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Count%20no%20of%20binary%20string%20with%20no%20consecutive%201s.cpp)
+8. [Given n arrays, generate all combination with each element, SMART KEYPAD-I](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Given%20n%20arrays%2C%20generate%20all%20combination%20with%20each%20elementes%2C%20SMART%20KEYPAD-I.cpp)
+
 
 ### SEARCHING
 
