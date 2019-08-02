@@ -176,6 +176,8 @@
 3. Find the depth of letters in a string [Find the depth of letters in a string.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Find%20the%20depth%20of%20letters%20in%20a%20string.cpp)
 4. Centralize the phrase for given line capacity [Centralize the phrase for given line capacity.cpp](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Centralize%20the%20phrase%20for%20given%20line%20capacity.cpp)
 5. [generate all subset of given string](https://github.com/VisheshPatel/PI/blob/master/STRINGS/generate%20all%20subset%20of%20given%20string.cpp)
+6. [Print all the distinct permutations of given string in a lexicographic order](https://github.com/VisheshPatel/PI/blob/master/STRINGS/Print%20all%20the%20distinct%20permutations%20of%20given%20string%20in%20a%20lexicographic%20order.cpp)
+
 ### MATRIX
 
 1. Cheat Sheet to remember things easily [Matrix Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/MATRIX/Cheat%20Sheet.txt)
