@@ -293,6 +293,7 @@
 5. Merge Sort Analysis [Merge Sort Analysis.md](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Merge%20Sort%20Analysis.md)
 6. [bigint data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/bigint%20data%20structure.cpp)
 7. [binary tree for integers](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/binary%20tree%20for%20integers.cpp)
+8. [2d matrix,grid data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/2d%20matrix%2Cgrid%20data%20structure.cpp)
 
 ### GAME & PUZZLE
 
