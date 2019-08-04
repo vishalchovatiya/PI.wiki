@@ -294,6 +294,7 @@
 6. [bigint data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/bigint%20data%20structure.cpp)
 7. [binary tree for integers](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/binary%20tree%20for%20integers.cpp)
 8. [2d array, matrix, grid data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/2d%20array,%20matrix,%20grid%20data%20structure.cpp)
+9. [Disjoint-Set, Union-Find data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Disjoint-Set%2C%20Union-Find%20data%20structure.cpp)
 
 ### GAME & PUZZLE
 
