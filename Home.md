@@ -107,7 +107,7 @@
 8. [Given n arrays, generate all combination with each element, SMART KEYPAD-I](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Given%20n%20arrays%2C%20generate%20all%20combination%20with%20each%20elementes%2C%20SMART%20KEYPAD-I.cpp)
 9. [Given N & array find all sequence which sums to S](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Given%20N%20%26%20array%20find%20all%20sequence%20which%20sums%20to%20S.cpp)
 10. [N-Queen placement HARD, using bit masking](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/N-Queen%20placement%20HARD%2C%20using%20bit%20masking.cpp)
-
+11. [Search a word in 2D matrix](https://github.com/VisheshPatel/PI/blob/master/BACKTRACKING/Search%20word%20in%202D%20matrix.cpp)
 
 ### SEARCHING
 
