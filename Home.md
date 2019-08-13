@@ -119,7 +119,7 @@
 6. TODO [Find the square root of given no using binary search](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Find%20the%20square%20root%20of%20given%20no%20using%20binary%20search.cpp)
 7. [Aggressive cows & binary search](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Aggressive%20cows%20%26%20binary%20search.cpp)
 8. [Painter's partition problem](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Painter's%20partition%20problem.cpp)
-
+9. [Read thje pages, google interview question](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Read%20thje%20pages%2C%20google%20interview%20question.cpp)
 
 ### STACK
 
