@@ -118,6 +118,7 @@
 5. Find the max in first increasing and then decreasing array[Binary Search Variation](https://github.com/VisheshPatel/PI/blob/master/ARRAY/Find%20the%20max%20in%20%20first%20increasing%20and%20then%20decreasing%20array.cpp)
 6. TODO [Find the square root of given no using binary search](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Find%20the%20square%20root%20of%20given%20no%20using%20binary%20search.cpp)
 7. [Aggressive cows & binary search](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Aggressive%20cows%20%26%20binary%20search.cpp)
+8. [Painter's partition problem](https://github.com/VisheshPatel/PI/blob/master/BINARY%20SEARCH/Painter's%20partition%20problem.cpp)
 
 
 ### STACK
