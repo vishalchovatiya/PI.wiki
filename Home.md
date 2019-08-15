@@ -278,6 +278,7 @@
 ### SEGMENT TREE
 1. [Recursive implementation range minimum segment tree](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Recursive%20implementation%20range%20minimum%20segment%20tree.cpp)
 2. [Iterative implementation range minimum segment tree](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Iterative%20implementation%20range%20minimum%20segment%20tree.cpp)
+3. [Segment tree C++ implementation](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Segment%20tree%20C%2B%2B%20implementation.cpp)
 
 
 ### BIT FIDDLING
