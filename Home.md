@@ -275,6 +275,10 @@
 ### INTERVAL TREE
 1. [Overlapping interval count](https://github.com/VisheshPatel/PI/blob/master/TREE/INTERVAL_TREE/overlapping%20interval%20count.cpp)
 
+### SEGMENT TREE
+1. [Recursive implementation range minimum segment tree](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Recursive%20implementation%20range%20minimum%20segment%20tree.cpp)
+
+
 ### BIT FIDDLING
 
 1. [Notes](https://github.com/VisheshPatel/PI/blob/master/BITS/Notes.md)
