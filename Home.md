@@ -280,7 +280,7 @@
 2. [Iterative implementation range minimum segment tree](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Iterative%20implementation%20range%20minimum%20segment%20tree.cpp)
 3. [Iterative segment tree C++ implementation](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Iterative%20segment%20tree%20C++%20implementation.cpp)
 4. [Recursive segment tree C++ implementation](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Recursive%20segment%20tree%20C%2B%2B%20implementation.cpp)
-
+5. [Fibonacci meets GCD](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Fibonacci%20meets%20GCD.cpp)
 
 ### BIT FIDDLING
 
