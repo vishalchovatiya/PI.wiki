@@ -281,6 +281,7 @@
 3. [Iterative segment tree C++ implementation](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Iterative%20segment%20tree%20C++%20implementation.cpp)
 4. [Recursive segment tree C++ implementation](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Recursive%20segment%20tree%20C%2B%2B%20implementation.cpp)
 5. [Fibonacci meets GCD](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/Fibonacci%20meets%20GCD.cpp)
+6. [MO's Algorithm, fix range minimum query, distinct elements in subarray](https://github.com/VisheshPatel/PI/blob/master/SEGMENT_TREE/MO's%20Algorithm%2C%20fix%20range%20minimum%20query%2C%20distinct%20elements%20in%20subarray.cpp)
 
 ### BIT FIDDLING
 
