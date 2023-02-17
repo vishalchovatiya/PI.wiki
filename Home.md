@@ -309,7 +309,7 @@
 7. [binary tree for integers](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/binary%20tree%20for%20integers.cpp)
 8. [2d array, matrix, grid data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/2d%20array,%20matrix,%20grid%20data%20structure.cpp)
 9. [Disjoint-Set, Union-Find data structure](https://github.com/VisheshPatel/PI/blob/master/MISCELLANEOUS/Disjoint-Set%2C%20Union-Find%20data%20structure.cpp)
-10. (Convex Hull By Graham Scan)[https://github.com/vishalchovatiya/PI/blob/master/MISCELLANEOUS/Convex%20Hull%20By%20Graham%20Scan.CPP]
+10. [Convex Hull By Graham Scan](https://github.com/vishalchovatiya/PI/blob/master/MISCELLANEOUS/Convex%20Hull%20By%20Graham%20Scan.CPP)
 
 ### GAME & PUZZLE
 
