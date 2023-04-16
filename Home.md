@@ -28,9 +28,7 @@
 22. [Even & Odd divisor's sum](https://github.com/VisheshPatel/PI/blob/master/MATH/Even%20%26%20Odd%20divisor's%20sum.cpp)
 23. [Nth Fibonacci Term](https://github.com/VisheshPatel/PI/blob/master/MATH/Nth%20Fibonacci%20Term.cpp)
 24. [Karatsuba's algorithm for multiplication and squaring n digit number](https://github.com/vishalchovatiya/PI/blob/master/MATH/karatsuba_multiplication.cpp)
-
 25 [Polynomial_evaluation_horner_method](https://github.com/vishalchovatiya/PI/blob/master/MATH/Polynomial_evaluation_horner_method.cpp)
-
 26 [Fast_Fourier_Transform_Multiply_Number](https://github.com/vishalchovatiya/PI/blob/master/MATH/Fast_Fourier_Transform_Multiply_Number.cpp)
 
 ### GRAPH
