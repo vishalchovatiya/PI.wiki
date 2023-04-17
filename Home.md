@@ -55,6 +55,9 @@
 20. Longest Path DAG [Longest Path DAG.cpp](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Longest%20Path%20DAG.cpp)
 21. [Mother Vertex](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Mother%20Vertex.cpp)
 22. [Generate random graph](https://github.com/VisheshPatel/PI/blob/master/GRAPH/Generate%20random%20graph.cpp).
+23. [Weakly connected components](https://github.com/vishalchovatiya/PI/blob/2c144c8f94c184bb8e729fe277062e755178c9cf/GRAPH/Weakly%20connected%20components.cpp)
+
+
 ### SORTING
 
 1. Cheat Sheet to remember things easily. [Sorting Cheat Sheet.txt](https://github.com/VisheshPatel/PI/blob/master/SORTING/Cheat%20Sheet.txt)
